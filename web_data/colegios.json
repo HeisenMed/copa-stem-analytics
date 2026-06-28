@@ -1,0 +1,2483 @@
+{
+  "generado_en": "2026-06-07T23:30:17.417741+00:00",
+  "colegios": [
+    {
+      "slug": "i-e-jose-miguel-de-restrepo-y-puerta",
+      "nombre": "I.E. José Miguel de Restrepo y Puerta",
+      "municipio": "Copacabana",
+      "tipo_institucion": "Pública",
+      "kpis": {
+        "inscritos": 393,
+        "presentaron": 310,
+        "tasa_presentacion": 78.9,
+        "promedio_puntaje": 46.5,
+        "aprobacion_60": 34.8,
+        "pct_sobresalientes": 11.6,
+        "indice_riesgo_prom": 0.0,
+        "casos_a_revisar": 2
+      },
+      "distribuciones": {
+        "por_grado": [
+          {
+            "label": "9",
+            "value": 114
+          },
+          {
+            "label": "10",
+            "value": 169
+          },
+          {
+            "label": "11",
+            "value": 110
+          }
+        ],
+        "por_genero": [
+          {
+            "label": "Masculino",
+            "value": 206
+          },
+          {
+            "label": "Femenino",
+            "value": 185
+          },
+          {
+            "label": "No binario",
+            "value": 2
+          }
+        ],
+        "nivel_programacion": [
+          {
+            "label": "Ninguna",
+            "value": 242
+          },
+          {
+            "label": "Básica",
+            "value": 129
+          },
+          {
+            "label": "Intermedia",
+            "value": 20
+          },
+          {
+            "label": "Avanzada",
+            "value": 2
+          }
+        ],
+        "histograma_puntaje": [
+          {
+            "label": "0-20",
+            "value": 59
+          },
+          {
+            "label": "20-40",
+            "value": 85
+          },
+          {
+            "label": "40-60",
+            "value": 79
+          },
+          {
+            "label": "60-80",
+            "value": 60
+          },
+          {
+            "label": "80-100",
+            "value": 27
+          }
+        ],
+        "boxplot_puntaje": {
+          "min": 5.0,
+          "q1": 25.0,
+          "mediana": 45.0,
+          "q3": 65.0,
+          "max": 100.0,
+          "n": 310
+        },
+        "puntaje_por_grado": [
+          {
+            "n": 71,
+            "promedio": 39.4,
+            "mediana": 30.0,
+            "min": 5.0,
+            "max": 95.0,
+            "aprob_60": 26.8,
+            "grado": 9
+          },
+          {
+            "n": 148,
+            "promedio": 46.5,
+            "mediana": 45.0,
+            "min": 10.0,
+            "max": 100.0,
+            "aprob_60": 35.1,
+            "grado": 10
+          },
+          {
+            "n": 91,
+            "promedio": 52.2,
+            "mediana": 50.0,
+            "min": 10.0,
+            "max": 100.0,
+            "aprob_60": 40.7,
+            "grado": 11
+          }
+        ],
+        "histograma_por_grado": [
+          {
+            "grado": 9,
+            "histograma": [
+              {
+                "label": "0-20",
+                "value": 20
+              },
+              {
+                "label": "20-40",
+                "value": 22
+              },
+              {
+                "label": "40-60",
+                "value": 17
+              },
+              {
+                "label": "60-80",
+                "value": 7
+              },
+              {
+                "label": "80-100",
+                "value": 5
+              }
+            ]
+          },
+          {
+            "grado": 10,
+            "histograma": [
+              {
+                "label": "0-20",
+                "value": 26
+              },
+              {
+                "label": "20-40",
+                "value": 44
+              },
+              {
+                "label": "40-60",
+                "value": 37
+              },
+              {
+                "label": "60-80",
+                "value": 30
+              },
+              {
+                "label": "80-100",
+                "value": 11
+              }
+            ]
+          },
+          {
+            "grado": 11,
+            "histograma": [
+              {
+                "label": "0-20",
+                "value": 13
+              },
+              {
+                "label": "20-40",
+                "value": 19
+              },
+              {
+                "label": "40-60",
+                "value": 25
+              },
+              {
+                "label": "60-80",
+                "value": 23
+              },
+              {
+                "label": "80-100",
+                "value": 11
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "i-e-san-luis-gonzaga",
+      "nombre": "I.E. San Luis Gonzaga",
+      "municipio": "Copacabana",
+      "tipo_institucion": "Pública",
+      "kpis": {
+        "inscritos": 326,
+        "presentaron": 146,
+        "tasa_presentacion": 44.8,
+        "promedio_puntaje": 37.7,
+        "aprobacion_60": 19.9,
+        "pct_sobresalientes": 8.2,
+        "indice_riesgo_prom": 4.58,
+        "casos_a_revisar": 2
+      },
+      "distribuciones": {
+        "por_grado": [
+          {
+            "label": "9",
+            "value": 117
+          },
+          {
+            "label": "10",
+            "value": 108
+          },
+          {
+            "label": "11",
+            "value": 101
+          }
+        ],
+        "por_genero": [
+          {
+            "label": "Femenino",
+            "value": 162
+          },
+          {
+            "label": "Masculino",
+            "value": 160
+          },
+          {
+            "label": "Prefiero no decirlo",
+            "value": 4
+          }
+        ],
+        "nivel_programacion": [
+          {
+            "label": "Ninguna",
+            "value": 189
+          },
+          {
+            "label": "Básica",
+            "value": 112
+          },
+          {
+            "label": "Intermedia",
+            "value": 25
+          }
+        ],
+        "histograma_puntaje": [
+          {
+            "label": "0-20",
+            "value": 42
+          },
+          {
+            "label": "20-40",
+            "value": 55
+          },
+          {
+            "label": "40-60",
+            "value": 23
+          },
+          {
+            "label": "60-80",
+            "value": 19
+          },
+          {
+            "label": "80-100",
+            "value": 7
+          }
+        ],
+        "boxplot_puntaje": {
+          "min": 0.0,
+          "q1": 20.0,
+          "mediana": 35.0,
+          "q3": 50.0,
+          "max": 100.0,
+          "n": 146
+        },
+        "puntaje_por_grado": [
+          {
+            "n": 68,
+            "promedio": 34.6,
+            "mediana": 30.0,
+            "min": 0.0,
+            "max": 100.0,
+            "aprob_60": 14.7,
+            "grado": 9
+          },
+          {
+            "n": 39,
+            "promedio": 38.1,
+            "mediana": 35.0,
+            "min": 0.0,
+            "max": 90.0,
+            "aprob_60": 23.1,
+            "grado": 10
+          },
+          {
+            "n": 39,
+            "promedio": 42.8,
+            "mediana": 35.0,
+            "min": 5.0,
+            "max": 95.0,
+            "aprob_60": 25.6,
+            "grado": 11
+          }
+        ],
+        "histograma_por_grado": [
+          {
+            "grado": 9,
+            "histograma": [
+              {
+                "label": "0-20",
+                "value": 23
+              },
+              {
+                "label": "20-40",
+                "value": 24
+              },
+              {
+                "label": "40-60",
+                "value": 12
+              },
+              {
+                "label": "60-80",
+                "value": 8
+              },
+              {
+                "label": "80-100",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "grado": 10,
+            "histograma": [
+              {
+                "label": "0-20",
+                "value": 11
+              },
+              {
+                "label": "20-40",
+                "value": 14
+              },
+              {
+                "label": "40-60",
+                "value": 7
+              },
+              {
+                "label": "60-80",
+                "value": 4
+              },
+              {
+                "label": "80-100",
+                "value": 3
+              }
+            ]
+          },
+          {
+            "grado": 11,
+            "histograma": [
+              {
+                "label": "0-20",
+                "value": 8
+              },
+              {
+                "label": "20-40",
+                "value": 17
+              },
+              {
+                "label": "40-60",
+                "value": 4
+              },
+              {
+                "label": "60-80",
+                "value": 7
+              },
+              {
+                "label": "80-100",
+                "value": 3
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "i-e-presbitero-bernardo-montoya-giraldo",
+      "nombre": "I. E. Presbítero Bernardo Montoya Giraldo",
+      "municipio": "Copacabana",
+      "tipo_institucion": "Pública",
+      "kpis": {
+        "inscritos": 281,
+        "presentaron": 263,
+        "tasa_presentacion": 93.6,
+        "promedio_puntaje": 33.2,
+        "aprobacion_60": 11.8,
+        "pct_sobresalientes": 2.7,
+        "indice_riesgo_prom": 0.47,
+        "casos_a_revisar": 2
+      },
+      "distribuciones": {
+        "por_grado": [
+          {
+            "label": "9",
+            "value": 98
+          },
+          {
+            "label": "10",
+            "value": 108
+          },
+          {
+            "label": "11",
+            "value": 75
+          }
+        ],
+        "por_genero": [
+          {
+            "label": "Femenino",
+            "value": 146
+          },
+          {
+            "label": "Masculino",
+            "value": 134
+          },
+          {
+            "label": "Prefiero no decirlo",
+            "value": 1
+          }
+        ],
+        "nivel_programacion": [
+          {
+            "label": "Ninguna",
+            "value": 143
+          },
+          {
+            "label": "Básica",
+            "value": 119
+          },
+          {
+            "label": "Intermedia",
+            "value": 19
+          }
+        ],
+        "histograma_puntaje": [
+          {
+            "label": "0-20",
+            "value": 88
+          },
+          {
+            "label": "20-40",
+            "value": 112
+          },
+          {
+            "label": "40-60",
+            "value": 40
+          },
+          {
+            "label": "60-80",
+            "value": 19
+          },
+          {
+            "label": "80-100",
+            "value": 4
+          }
+        ],
+        "boxplot_puntaje": {
+          "min": 0.0,
+          "q1": 20.0,
+          "mediana": 30.0,
+          "q3": 40.0,
+          "max": 95.0,
+          "n": 263
+        },
+        "puntaje_por_grado": [
+          {
+            "n": 83,
+            "promedio": 34.4,
+            "mediana": 30.0,
+            "min": 0.0,
+            "max": 90.0,
+            "aprob_60": 15.7,
+            "grado": 9
+          },
+          {
+            "n": 106,
+            "promedio": 30.0,
+            "mediana": 25.0,
+            "min": 0.0,
+            "max": 95.0,
+            "aprob_60": 8.5,
+            "grado": 10
+          },
+          {
+            "n": 74,
+            "promedio": 36.4,
+            "mediana": 35.0,
+            "min": 10.0,
+            "max": 95.0,
+            "aprob_60": 12.2,
+            "grado": 11
+          }
+        ],
+        "histograma_por_grado": [
+          {
+            "grado": 9,
+            "histograma": [
+              {
+                "label": "0-20",
+                "value": 27
+              },
+              {
+                "label": "20-40",
+                "value": 33
+              },
+              {
+                "label": "40-60",
+                "value": 12
+              },
+              {
+                "label": "60-80",
+                "value": 9
+              },
+              {
+                "label": "80-100",
+                "value": 2
+              }
+            ]
+          },
+          {
+            "grado": 10,
+            "histograma": [
+              {
+                "label": "0-20",
+                "value": 43
+              },
+              {
+                "label": "20-40",
+                "value": 44
+              },
+              {
+                "label": "40-60",
+                "value": 13
+              },
+              {
+                "label": "60-80",
+                "value": 5
+              },
+              {
+                "label": "80-100",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "grado": 11,
+            "histograma": [
+              {
+                "label": "0-20",
+                "value": 18
+              },
+              {
+                "label": "20-40",
+                "value": 35
+              },
+              {
+                "label": "40-60",
+                "value": 15
+              },
+              {
+                "label": "60-80",
+                "value": 5
+              },
+              {
+                "label": "80-100",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "i-e-emiliano-garcia",
+      "nombre": "I.E. Emiliano García",
+      "municipio": "Girardota",
+      "tipo_institucion": "Pública",
+      "kpis": {
+        "inscritos": 210,
+        "presentaron": 155,
+        "tasa_presentacion": 73.8,
+        "promedio_puntaje": 58.3,
+        "aprobacion_60": 53.5,
+        "pct_sobresalientes": 25.2,
+        "indice_riesgo_prom": 0.0,
+        "casos_a_revisar": 5
+      },
+      "distribuciones": {
+        "por_grado": [
+          {
+            "label": "9",
+            "value": 61
+          },
+          {
+            "label": "10",
+            "value": 66
+          },
+          {
+            "label": "11",
+            "value": 83
+          }
+        ],
+        "por_genero": [
+          {
+            "label": "Femenino",
+            "value": 107
+          },
+          {
+            "label": "Masculino",
+            "value": 101
+          },
+          {
+            "label": "Prefiero no decirlo",
+            "value": 2
+          }
+        ],
+        "nivel_programacion": [
+          {
+            "label": "Ninguna",
+            "value": 109
+          },
+          {
+            "label": "Básica",
+            "value": 83
+          },
+          {
+            "label": "Intermedia",
+            "value": 17
+          },
+          {
+            "label": "Avanzada",
+            "value": 1
+          }
+        ],
+        "histograma_puntaje": [
+          {
+            "label": "0-20",
+            "value": 15
+          },
+          {
+            "label": "20-40",
+            "value": 32
+          },
+          {
+            "label": "40-60",
+            "value": 40
+          },
+          {
+            "label": "60-80",
+            "value": 35
+          },
+          {
+            "label": "80-100",
+            "value": 33
+          }
+        ],
+        "boxplot_puntaje": {
+          "min": 0.0,
+          "q1": 40.0,
+          "mediana": 60.0,
+          "q3": 77.5,
+          "max": 100.0,
+          "n": 155
+        },
+        "puntaje_por_grado": [
+          {
+            "n": 37,
+            "promedio": 52.7,
+            "mediana": 50.0,
+            "min": 5.0,
+            "max": 95.0,
+            "aprob_60": 43.2,
+            "grado": 9
+          },
+          {
+            "n": 53,
+            "promedio": 51.0,
+            "mediana": 50.0,
+            "min": 0.0,
+            "max": 100.0,
+            "aprob_60": 41.5,
+            "grado": 10
+          },
+          {
+            "n": 65,
+            "promedio": 67.4,
+            "mediana": 70.0,
+            "min": 20.0,
+            "max": 100.0,
+            "aprob_60": 69.2,
+            "grado": 11
+          }
+        ],
+        "histograma_por_grado": [
+          {
+            "grado": 9,
+            "histograma": [
+              {
+                "label": "0-20",
+                "value": 4
+              },
+              {
+                "label": "20-40",
+                "value": 11
+              },
+              {
+                "label": "40-60",
+                "value": 9
+              },
+              {
+                "label": "60-80",
+                "value": 7
+              },
+              {
+                "label": "80-100",
+                "value": 6
+              }
+            ]
+          },
+          {
+            "grado": 10,
+            "histograma": [
+              {
+                "label": "0-20",
+                "value": 9
+              },
+              {
+                "label": "20-40",
+                "value": 12
+              },
+              {
+                "label": "40-60",
+                "value": 16
+              },
+              {
+                "label": "60-80",
+                "value": 9
+              },
+              {
+                "label": "80-100",
+                "value": 7
+              }
+            ]
+          },
+          {
+            "grado": 11,
+            "histograma": [
+              {
+                "label": "0-20",
+                "value": 2
+              },
+              {
+                "label": "20-40",
+                "value": 9
+              },
+              {
+                "label": "40-60",
+                "value": 15
+              },
+              {
+                "label": "60-80",
+                "value": 19
+              },
+              {
+                "label": "80-100",
+                "value": 20
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "i-e-atanasio-girardot",
+      "nombre": "I.E. Atanasio Girardot",
+      "municipio": "Girardota",
+      "tipo_institucion": "Pública",
+      "kpis": {
+        "inscritos": 172,
+        "presentaron": 17,
+        "tasa_presentacion": 9.9,
+        "promedio_puntaje": 46.8,
+        "aprobacion_60": 29.4,
+        "pct_sobresalientes": 11.8,
+        "indice_riesgo_prom": 0.82,
+        "casos_a_revisar": 0
+      },
+      "distribuciones": {
+        "por_grado": [
+          {
+            "label": "9",
+            "value": 94
+          },
+          {
+            "label": "10",
+            "value": 36
+          },
+          {
+            "label": "11",
+            "value": 42
+          }
+        ],
+        "por_genero": [
+          {
+            "label": "Femenino",
+            "value": 93
+          },
+          {
+            "label": "Masculino",
+            "value": 76
+          },
+          {
+            "label": "No binario",
+            "value": 3
+          }
+        ],
+        "nivel_programacion": [
+          {
+            "label": "Ninguna",
+            "value": 92
+          },
+          {
+            "label": "Básica",
+            "value": 65
+          },
+          {
+            "label": "Intermedia",
+            "value": 12
+          },
+          {
+            "label": "Avanzada",
+            "value": 3
+          }
+        ],
+        "histograma_puntaje": [
+          {
+            "label": "0-20",
+            "value": 4
+          },
+          {
+            "label": "20-40",
+            "value": 4
+          },
+          {
+            "label": "40-60",
+            "value": 4
+          },
+          {
+            "label": "60-80",
+            "value": 3
+          },
+          {
+            "label": "80-100",
+            "value": 2
+          }
+        ],
+        "boxplot_puntaje": {
+          "min": 5.0,
+          "q1": 25.0,
+          "mediana": 50.0,
+          "q3": 70.0,
+          "max": 95.0,
+          "n": 17
+        },
+        "puntaje_por_grado": [
+          {
+            "n": 17,
+            "promedio": 46.8,
+            "mediana": 50.0,
+            "min": 5.0,
+            "max": 95.0,
+            "aprob_60": 29.4,
+            "grado": 9
+          },
+          {
+            "n": 0,
+            "promedio": null,
+            "mediana": null,
+            "min": null,
+            "max": null,
+            "grado": 10
+          },
+          {
+            "n": 0,
+            "promedio": null,
+            "mediana": null,
+            "min": null,
+            "max": null,
+            "grado": 11
+          }
+        ],
+        "histograma_por_grado": [
+          {
+            "grado": 9,
+            "histograma": [
+              {
+                "label": "0-20",
+                "value": 4
+              },
+              {
+                "label": "20-40",
+                "value": 4
+              },
+              {
+                "label": "40-60",
+                "value": 4
+              },
+              {
+                "label": "60-80",
+                "value": 3
+              },
+              {
+                "label": "80-100",
+                "value": 2
+              }
+            ]
+          },
+          {
+            "grado": 10,
+            "histograma": [
+              {
+                "label": "0-20",
+                "value": 0
+              },
+              {
+                "label": "20-40",
+                "value": 0
+              },
+              {
+                "label": "40-60",
+                "value": 0
+              },
+              {
+                "label": "60-80",
+                "value": 0
+              },
+              {
+                "label": "80-100",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "grado": 11,
+            "histograma": [
+              {
+                "label": "0-20",
+                "value": 0
+              },
+              {
+                "label": "20-40",
+                "value": 0
+              },
+              {
+                "label": "40-60",
+                "value": 0
+              },
+              {
+                "label": "60-80",
+                "value": 0
+              },
+              {
+                "label": "80-100",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "colegio-cooperativo-juan-del-corral",
+      "nombre": "Colegio Cooperativo Juan del Corral",
+      "municipio": "Copacabana",
+      "tipo_institucion": "Privada",
+      "kpis": {
+        "inscritos": 115,
+        "presentaron": 110,
+        "tasa_presentacion": 95.7,
+        "promedio_puntaje": 40.2,
+        "aprobacion_60": 22.7,
+        "pct_sobresalientes": 4.5,
+        "indice_riesgo_prom": 5.61,
+        "casos_a_revisar": 0
+      },
+      "distribuciones": {
+        "por_grado": [
+          {
+            "label": "9",
+            "value": 40
+          },
+          {
+            "label": "10",
+            "value": 41
+          },
+          {
+            "label": "11",
+            "value": 34
+          }
+        ],
+        "por_genero": [
+          {
+            "label": "Masculino",
+            "value": 60
+          },
+          {
+            "label": "Femenino",
+            "value": 54
+          },
+          {
+            "label": "No binario",
+            "value": 1
+          }
+        ],
+        "nivel_programacion": [
+          {
+            "label": "Ninguna",
+            "value": 80
+          },
+          {
+            "label": "Básica",
+            "value": 29
+          },
+          {
+            "label": "Intermedia",
+            "value": 6
+          }
+        ],
+        "histograma_puntaje": [
+          {
+            "label": "0-20",
+            "value": 28
+          },
+          {
+            "label": "20-40",
+            "value": 35
+          },
+          {
+            "label": "40-60",
+            "value": 32
+          },
+          {
+            "label": "60-80",
+            "value": 13
+          },
+          {
+            "label": "80-100",
+            "value": 2
+          }
+        ],
+        "boxplot_puntaje": {
+          "min": 0.0,
+          "q1": 21.2,
+          "mediana": 35.0,
+          "q3": 55.0,
+          "max": 90.0,
+          "n": 110
+        },
+        "puntaje_por_grado": [
+          {
+            "n": 39,
+            "promedio": 34.1,
+            "mediana": 35.0,
+            "min": 0.0,
+            "max": 75.0,
+            "aprob_60": 10.3,
+            "grado": 9
+          },
+          {
+            "n": 38,
+            "promedio": 40.7,
+            "mediana": 35.0,
+            "min": 10.0,
+            "max": 90.0,
+            "aprob_60": 28.9,
+            "grado": 10
+          },
+          {
+            "n": 33,
+            "promedio": 47.0,
+            "mediana": 50.0,
+            "min": 10.0,
+            "max": 90.0,
+            "aprob_60": 30.3,
+            "grado": 11
+          }
+        ],
+        "histograma_por_grado": [
+          {
+            "grado": 9,
+            "histograma": [
+              {
+                "label": "0-20",
+                "value": 13
+              },
+              {
+                "label": "20-40",
+                "value": 14
+              },
+              {
+                "label": "40-60",
+                "value": 10
+              },
+              {
+                "label": "60-80",
+                "value": 2
+              },
+              {
+                "label": "80-100",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "grado": 10,
+            "histograma": [
+              {
+                "label": "0-20",
+                "value": 11
+              },
+              {
+                "label": "20-40",
+                "value": 13
+              },
+              {
+                "label": "40-60",
+                "value": 8
+              },
+              {
+                "label": "60-80",
+                "value": 5
+              },
+              {
+                "label": "80-100",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "grado": 11,
+            "histograma": [
+              {
+                "label": "0-20",
+                "value": 4
+              },
+              {
+                "label": "20-40",
+                "value": 8
+              },
+              {
+                "label": "40-60",
+                "value": 14
+              },
+              {
+                "label": "60-80",
+                "value": 6
+              },
+              {
+                "label": "80-100",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "colegio-juan-bernardone",
+      "nombre": "Colegio Juan Bernardone",
+      "municipio": "Girardota",
+      "tipo_institucion": "Privada",
+      "kpis": {
+        "inscritos": 94,
+        "presentaron": 0,
+        "tasa_presentacion": 0.0,
+        "promedio_puntaje": null,
+        "aprobacion_60": null,
+        "pct_sobresalientes": null,
+        "indice_riesgo_prom": null,
+        "casos_a_revisar": 0
+      },
+      "distribuciones": {
+        "por_grado": [
+          {
+            "label": "9",
+            "value": 35
+          },
+          {
+            "label": "10",
+            "value": 26
+          },
+          {
+            "label": "11",
+            "value": 33
+          }
+        ],
+        "por_genero": [
+          {
+            "label": "Masculino",
+            "value": 50
+          },
+          {
+            "label": "Femenino",
+            "value": 42
+          },
+          {
+            "label": "Prefiero no decirlo",
+            "value": 2
+          }
+        ],
+        "nivel_programacion": [
+          {
+            "label": "Ninguna",
+            "value": 70
+          },
+          {
+            "label": "Básica",
+            "value": 21
+          },
+          {
+            "label": "Intermedia",
+            "value": 3
+          }
+        ],
+        "histograma_puntaje": [
+          {
+            "label": "0-20",
+            "value": 0
+          },
+          {
+            "label": "20-40",
+            "value": 0
+          },
+          {
+            "label": "40-60",
+            "value": 0
+          },
+          {
+            "label": "60-80",
+            "value": 0
+          },
+          {
+            "label": "80-100",
+            "value": 0
+          }
+        ],
+        "boxplot_puntaje": null,
+        "puntaje_por_grado": [
+          {
+            "n": 0,
+            "promedio": null,
+            "mediana": null,
+            "min": null,
+            "max": null,
+            "grado": 9
+          },
+          {
+            "n": 0,
+            "promedio": null,
+            "mediana": null,
+            "min": null,
+            "max": null,
+            "grado": 10
+          },
+          {
+            "n": 0,
+            "promedio": null,
+            "mediana": null,
+            "min": null,
+            "max": null,
+            "grado": 11
+          }
+        ],
+        "histograma_por_grado": [
+          {
+            "grado": 9,
+            "histograma": [
+              {
+                "label": "0-20",
+                "value": 0
+              },
+              {
+                "label": "20-40",
+                "value": 0
+              },
+              {
+                "label": "40-60",
+                "value": 0
+              },
+              {
+                "label": "60-80",
+                "value": 0
+              },
+              {
+                "label": "80-100",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "grado": 10,
+            "histograma": [
+              {
+                "label": "0-20",
+                "value": 0
+              },
+              {
+                "label": "20-40",
+                "value": 0
+              },
+              {
+                "label": "40-60",
+                "value": 0
+              },
+              {
+                "label": "60-80",
+                "value": 0
+              },
+              {
+                "label": "80-100",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "grado": 11,
+            "histograma": [
+              {
+                "label": "0-20",
+                "value": 0
+              },
+              {
+                "label": "20-40",
+                "value": 0
+              },
+              {
+                "label": "40-60",
+                "value": 0
+              },
+              {
+                "label": "60-80",
+                "value": 0
+              },
+              {
+                "label": "80-100",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "instituto-parroquial-nuestra-senora-de-la-presentacion",
+      "nombre": "Instituto Parroquial Nuestra Señora de la Presentación",
+      "municipio": "Girardota",
+      "tipo_institucion": "Privada",
+      "kpis": {
+        "inscritos": 88,
+        "presentaron": 88,
+        "tasa_presentacion": 100.0,
+        "promedio_puntaje": 47.0,
+        "aprobacion_60": 29.5,
+        "pct_sobresalientes": 12.5,
+        "indice_riesgo_prom": 1.42,
+        "casos_a_revisar": 0
+      },
+      "distribuciones": {
+        "por_grado": [
+          {
+            "label": "9",
+            "value": 41
+          },
+          {
+            "label": "10",
+            "value": 25
+          },
+          {
+            "label": "11",
+            "value": 22
+          }
+        ],
+        "por_genero": [
+          {
+            "label": "Femenino",
+            "value": 48
+          },
+          {
+            "label": "Masculino",
+            "value": 40
+          }
+        ],
+        "nivel_programacion": [
+          {
+            "label": "Ninguna",
+            "value": 5
+          },
+          {
+            "label": "Básica",
+            "value": 57
+          },
+          {
+            "label": "Intermedia",
+            "value": 26
+          }
+        ],
+        "histograma_puntaje": [
+          {
+            "label": "0-20",
+            "value": 11
+          },
+          {
+            "label": "20-40",
+            "value": 30
+          },
+          {
+            "label": "40-60",
+            "value": 28
+          },
+          {
+            "label": "60-80",
+            "value": 12
+          },
+          {
+            "label": "80-100",
+            "value": 7
+          }
+        ],
+        "boxplot_puntaje": {
+          "min": 10.0,
+          "q1": 30.0,
+          "mediana": 45.0,
+          "q3": 60.0,
+          "max": 100.0,
+          "n": 88
+        },
+        "puntaje_por_grado": [
+          {
+            "n": 41,
+            "promedio": 40.9,
+            "mediana": 35.0,
+            "min": 10.0,
+            "max": 85.0,
+            "aprob_60": 19.5,
+            "grado": 9
+          },
+          {
+            "n": 25,
+            "promedio": 50.6,
+            "mediana": 50.0,
+            "min": 20.0,
+            "max": 100.0,
+            "aprob_60": 32.0,
+            "grado": 10
+          },
+          {
+            "n": 22,
+            "promedio": 54.3,
+            "mediana": 55.0,
+            "min": 15.0,
+            "max": 85.0,
+            "aprob_60": 45.5,
+            "grado": 11
+          }
+        ],
+        "histograma_por_grado": [
+          {
+            "grado": 9,
+            "histograma": [
+              {
+                "label": "0-20",
+                "value": 7
+              },
+              {
+                "label": "20-40",
+                "value": 17
+              },
+              {
+                "label": "40-60",
+                "value": 11
+              },
+              {
+                "label": "60-80",
+                "value": 4
+              },
+              {
+                "label": "80-100",
+                "value": 2
+              }
+            ]
+          },
+          {
+            "grado": 10,
+            "histograma": [
+              {
+                "label": "0-20",
+                "value": 2
+              },
+              {
+                "label": "20-40",
+                "value": 10
+              },
+              {
+                "label": "40-60",
+                "value": 7
+              },
+              {
+                "label": "60-80",
+                "value": 3
+              },
+              {
+                "label": "80-100",
+                "value": 3
+              }
+            ]
+          },
+          {
+            "grado": 11,
+            "histograma": [
+              {
+                "label": "0-20",
+                "value": 2
+              },
+              {
+                "label": "20-40",
+                "value": 3
+              },
+              {
+                "label": "40-60",
+                "value": 10
+              },
+              {
+                "label": "60-80",
+                "value": 5
+              },
+              {
+                "label": "80-100",
+                "value": 2
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "colegio-neosistemas",
+      "nombre": "Colegio Neosistemas",
+      "municipio": "Girardota",
+      "tipo_institucion": "Privada",
+      "kpis": {
+        "inscritos": 83,
+        "presentaron": 73,
+        "tasa_presentacion": 88.0,
+        "promedio_puntaje": 64.6,
+        "aprobacion_60": 61.6,
+        "pct_sobresalientes": 30.1,
+        "indice_riesgo_prom": 0.0,
+        "casos_a_revisar": 0
+      },
+      "distribuciones": {
+        "por_grado": [
+          {
+            "label": "9",
+            "value": 31
+          },
+          {
+            "label": "10",
+            "value": 24
+          },
+          {
+            "label": "11",
+            "value": 28
+          }
+        ],
+        "por_genero": [
+          {
+            "label": "Masculino",
+            "value": 45
+          },
+          {
+            "label": "Femenino",
+            "value": 37
+          },
+          {
+            "label": "No binario",
+            "value": 1
+          }
+        ],
+        "nivel_programacion": [
+          {
+            "label": "Ninguna",
+            "value": 2
+          },
+          {
+            "label": "Básica",
+            "value": 43
+          },
+          {
+            "label": "Intermedia",
+            "value": 35
+          },
+          {
+            "label": "Avanzada",
+            "value": 3
+          }
+        ],
+        "histograma_puntaje": [
+          {
+            "label": "0-20",
+            "value": 1
+          },
+          {
+            "label": "20-40",
+            "value": 9
+          },
+          {
+            "label": "40-60",
+            "value": 22
+          },
+          {
+            "label": "60-80",
+            "value": 22
+          },
+          {
+            "label": "80-100",
+            "value": 19
+          }
+        ],
+        "boxplot_puntaje": {
+          "min": 20.0,
+          "q1": 45.0,
+          "mediana": 65.0,
+          "q3": 85.0,
+          "max": 100.0,
+          "n": 73
+        },
+        "puntaje_por_grado": [
+          {
+            "n": 25,
+            "promedio": 71.2,
+            "mediana": 75.0,
+            "min": 25.0,
+            "max": 100.0,
+            "aprob_60": 72.0,
+            "grado": 9
+          },
+          {
+            "n": 24,
+            "promedio": 57.3,
+            "mediana": 57.5,
+            "min": 20.0,
+            "max": 90.0,
+            "aprob_60": 50.0,
+            "grado": 10
+          },
+          {
+            "n": 24,
+            "promedio": 65.0,
+            "mediana": 62.5,
+            "min": 35.0,
+            "max": 100.0,
+            "aprob_60": 62.5,
+            "grado": 11
+          }
+        ],
+        "histograma_por_grado": [
+          {
+            "grado": 9,
+            "histograma": [
+              {
+                "label": "0-20",
+                "value": 0
+              },
+              {
+                "label": "20-40",
+                "value": 3
+              },
+              {
+                "label": "40-60",
+                "value": 4
+              },
+              {
+                "label": "60-80",
+                "value": 8
+              },
+              {
+                "label": "80-100",
+                "value": 10
+              }
+            ]
+          },
+          {
+            "grado": 10,
+            "histograma": [
+              {
+                "label": "0-20",
+                "value": 1
+              },
+              {
+                "label": "20-40",
+                "value": 5
+              },
+              {
+                "label": "40-60",
+                "value": 7
+              },
+              {
+                "label": "60-80",
+                "value": 7
+              },
+              {
+                "label": "80-100",
+                "value": 4
+              }
+            ]
+          },
+          {
+            "grado": 11,
+            "histograma": [
+              {
+                "label": "0-20",
+                "value": 0
+              },
+              {
+                "label": "20-40",
+                "value": 1
+              },
+              {
+                "label": "40-60",
+                "value": 11
+              },
+              {
+                "label": "60-80",
+                "value": 7
+              },
+              {
+                "label": "80-100",
+                "value": 5
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "colegio-san-rafael",
+      "nombre": "Colegio San Rafael",
+      "municipio": "Copacabana",
+      "tipo_institucion": "Privada",
+      "kpis": {
+        "inscritos": 68,
+        "presentaron": 0,
+        "tasa_presentacion": 0.0,
+        "promedio_puntaje": null,
+        "aprobacion_60": null,
+        "pct_sobresalientes": null,
+        "indice_riesgo_prom": null,
+        "casos_a_revisar": 0
+      },
+      "distribuciones": {
+        "por_grado": [
+          {
+            "label": "9",
+            "value": 32
+          },
+          {
+            "label": "10",
+            "value": 21
+          },
+          {
+            "label": "11",
+            "value": 15
+          }
+        ],
+        "por_genero": [
+          {
+            "label": "Masculino",
+            "value": 41
+          },
+          {
+            "label": "Femenino",
+            "value": 27
+          }
+        ],
+        "nivel_programacion": [
+          {
+            "label": "Ninguna",
+            "value": 44
+          },
+          {
+            "label": "Básica",
+            "value": 20
+          },
+          {
+            "label": "Intermedia",
+            "value": 4
+          }
+        ],
+        "histograma_puntaje": [
+          {
+            "label": "0-20",
+            "value": 0
+          },
+          {
+            "label": "20-40",
+            "value": 0
+          },
+          {
+            "label": "40-60",
+            "value": 0
+          },
+          {
+            "label": "60-80",
+            "value": 0
+          },
+          {
+            "label": "80-100",
+            "value": 0
+          }
+        ],
+        "boxplot_puntaje": null,
+        "puntaje_por_grado": [
+          {
+            "n": 0,
+            "promedio": null,
+            "mediana": null,
+            "min": null,
+            "max": null,
+            "grado": 9
+          },
+          {
+            "n": 0,
+            "promedio": null,
+            "mediana": null,
+            "min": null,
+            "max": null,
+            "grado": 10
+          },
+          {
+            "n": 0,
+            "promedio": null,
+            "mediana": null,
+            "min": null,
+            "max": null,
+            "grado": 11
+          }
+        ],
+        "histograma_por_grado": [
+          {
+            "grado": 9,
+            "histograma": [
+              {
+                "label": "0-20",
+                "value": 0
+              },
+              {
+                "label": "20-40",
+                "value": 0
+              },
+              {
+                "label": "40-60",
+                "value": 0
+              },
+              {
+                "label": "60-80",
+                "value": 0
+              },
+              {
+                "label": "80-100",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "grado": 10,
+            "histograma": [
+              {
+                "label": "0-20",
+                "value": 0
+              },
+              {
+                "label": "20-40",
+                "value": 0
+              },
+              {
+                "label": "40-60",
+                "value": 0
+              },
+              {
+                "label": "60-80",
+                "value": 0
+              },
+              {
+                "label": "80-100",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "grado": 11,
+            "histograma": [
+              {
+                "label": "0-20",
+                "value": 0
+              },
+              {
+                "label": "20-40",
+                "value": 0
+              },
+              {
+                "label": "40-60",
+                "value": 0
+              },
+              {
+                "label": "60-80",
+                "value": 0
+              },
+              {
+                "label": "80-100",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "colegio-nuestra-senora-del-rosario",
+      "nombre": "Colegio Nuestra Señora del Rosario",
+      "municipio": "Girardota",
+      "tipo_institucion": "Privada",
+      "kpis": {
+        "inscritos": 65,
+        "presentaron": 41,
+        "tasa_presentacion": 63.1,
+        "promedio_puntaje": 39.3,
+        "aprobacion_60": 17.1,
+        "pct_sobresalientes": 7.3,
+        "indice_riesgo_prom": 0.63,
+        "casos_a_revisar": 0
+      },
+      "distribuciones": {
+        "por_grado": [
+          {
+            "label": "9",
+            "value": 25
+          },
+          {
+            "label": "10",
+            "value": 22
+          },
+          {
+            "label": "11",
+            "value": 18
+          }
+        ],
+        "por_genero": [
+          {
+            "label": "Femenino",
+            "value": 38
+          },
+          {
+            "label": "Masculino",
+            "value": 27
+          }
+        ],
+        "nivel_programacion": [
+          {
+            "label": "Ninguna",
+            "value": 38
+          },
+          {
+            "label": "Básica",
+            "value": 24
+          },
+          {
+            "label": "Intermedia",
+            "value": 3
+          }
+        ],
+        "histograma_puntaje": [
+          {
+            "label": "0-20",
+            "value": 9
+          },
+          {
+            "label": "20-40",
+            "value": 18
+          },
+          {
+            "label": "40-60",
+            "value": 8
+          },
+          {
+            "label": "60-80",
+            "value": 5
+          },
+          {
+            "label": "80-100",
+            "value": 1
+          }
+        ],
+        "boxplot_puntaje": {
+          "min": 10.0,
+          "q1": 25.0,
+          "mediana": 35.0,
+          "q3": 45.0,
+          "max": 85.0,
+          "n": 41
+        },
+        "puntaje_por_grado": [
+          {
+            "n": 14,
+            "promedio": 31.8,
+            "mediana": 30.0,
+            "min": 15.0,
+            "max": 75.0,
+            "aprob_60": 7.1,
+            "grado": 9
+          },
+          {
+            "n": 13,
+            "promedio": 48.1,
+            "mediana": 45.0,
+            "min": 10.0,
+            "max": 85.0,
+            "aprob_60": 23.1,
+            "grado": 10
+          },
+          {
+            "n": 14,
+            "promedio": 38.6,
+            "mediana": 35.0,
+            "min": 20.0,
+            "max": 80.0,
+            "aprob_60": 21.4,
+            "grado": 11
+          }
+        ],
+        "histograma_por_grado": [
+          {
+            "grado": 9,
+            "histograma": [
+              {
+                "label": "0-20",
+                "value": 4
+              },
+              {
+                "label": "20-40",
+                "value": 8
+              },
+              {
+                "label": "40-60",
+                "value": 1
+              },
+              {
+                "label": "60-80",
+                "value": 1
+              },
+              {
+                "label": "80-100",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "grado": 10,
+            "histograma": [
+              {
+                "label": "0-20",
+                "value": 2
+              },
+              {
+                "label": "20-40",
+                "value": 3
+              },
+              {
+                "label": "40-60",
+                "value": 5
+              },
+              {
+                "label": "60-80",
+                "value": 2
+              },
+              {
+                "label": "80-100",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "grado": 11,
+            "histograma": [
+              {
+                "label": "0-20",
+                "value": 3
+              },
+              {
+                "label": "20-40",
+                "value": 7
+              },
+              {
+                "label": "40-60",
+                "value": 2
+              },
+              {
+                "label": "60-80",
+                "value": 2
+              },
+              {
+                "label": "80-100",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "i-e-gabriela-mistral",
+      "nombre": "I.E. Gabriela Mistral",
+      "municipio": "Copacabana",
+      "tipo_institucion": "Pública",
+      "kpis": {
+        "inscritos": 34,
+        "presentaron": 0,
+        "tasa_presentacion": 0.0,
+        "promedio_puntaje": null,
+        "aprobacion_60": null,
+        "pct_sobresalientes": null,
+        "indice_riesgo_prom": 0.0,
+        "casos_a_revisar": 0
+      },
+      "distribuciones": {
+        "por_grado": [
+          {
+            "label": "9",
+            "value": 25
+          },
+          {
+            "label": "11",
+            "value": 9
+          }
+        ],
+        "por_genero": [
+          {
+            "label": "Femenino",
+            "value": 22
+          },
+          {
+            "label": "Masculino",
+            "value": 12
+          }
+        ],
+        "nivel_programacion": [
+          {
+            "label": "Ninguna",
+            "value": 14
+          },
+          {
+            "label": "Básica",
+            "value": 18
+          },
+          {
+            "label": "Intermedia",
+            "value": 2
+          }
+        ],
+        "histograma_puntaje": [
+          {
+            "label": "0-20",
+            "value": 0
+          },
+          {
+            "label": "20-40",
+            "value": 0
+          },
+          {
+            "label": "40-60",
+            "value": 0
+          },
+          {
+            "label": "60-80",
+            "value": 0
+          },
+          {
+            "label": "80-100",
+            "value": 0
+          }
+        ],
+        "boxplot_puntaje": null,
+        "puntaje_por_grado": [
+          {
+            "n": 0,
+            "promedio": null,
+            "mediana": null,
+            "min": null,
+            "max": null,
+            "grado": 9
+          },
+          {
+            "n": 0,
+            "promedio": null,
+            "mediana": null,
+            "min": null,
+            "max": null,
+            "grado": 10
+          },
+          {
+            "n": 0,
+            "promedio": null,
+            "mediana": null,
+            "min": null,
+            "max": null,
+            "grado": 11
+          }
+        ],
+        "histograma_por_grado": [
+          {
+            "grado": 9,
+            "histograma": [
+              {
+                "label": "0-20",
+                "value": 0
+              },
+              {
+                "label": "20-40",
+                "value": 0
+              },
+              {
+                "label": "40-60",
+                "value": 0
+              },
+              {
+                "label": "60-80",
+                "value": 0
+              },
+              {
+                "label": "80-100",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "grado": 10,
+            "histograma": [
+              {
+                "label": "0-20",
+                "value": 0
+              },
+              {
+                "label": "20-40",
+                "value": 0
+              },
+              {
+                "label": "40-60",
+                "value": 0
+              },
+              {
+                "label": "60-80",
+                "value": 0
+              },
+              {
+                "label": "80-100",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "grado": 11,
+            "histograma": [
+              {
+                "label": "0-20",
+                "value": 0
+              },
+              {
+                "label": "20-40",
+                "value": 0
+              },
+              {
+                "label": "40-60",
+                "value": 0
+              },
+              {
+                "label": "60-80",
+                "value": 0
+              },
+              {
+                "label": "80-100",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "i-e-carlos-perez-mejia",
+      "nombre": "I.E. Carlos Pérez Mejía",
+      "municipio": "Bello",
+      "tipo_institucion": "Pública",
+      "kpis": {
+        "inscritos": 1,
+        "presentaron": 0,
+        "tasa_presentacion": 0.0,
+        "promedio_puntaje": null,
+        "aprobacion_60": null,
+        "pct_sobresalientes": null,
+        "indice_riesgo_prom": null,
+        "casos_a_revisar": 0
+      },
+      "distribuciones": {
+        "por_grado": [
+          {
+            "label": "11",
+            "value": 1
+          }
+        ],
+        "por_genero": [
+          {
+            "label": "Prefiero no decirlo",
+            "value": 1
+          }
+        ],
+        "nivel_programacion": [
+          {
+            "label": "Básica",
+            "value": 1
+          }
+        ],
+        "histograma_puntaje": [
+          {
+            "label": "0-20",
+            "value": 0
+          },
+          {
+            "label": "20-40",
+            "value": 0
+          },
+          {
+            "label": "40-60",
+            "value": 0
+          },
+          {
+            "label": "60-80",
+            "value": 0
+          },
+          {
+            "label": "80-100",
+            "value": 0
+          }
+        ],
+        "boxplot_puntaje": null,
+        "puntaje_por_grado": [
+          {
+            "n": 0,
+            "promedio": null,
+            "mediana": null,
+            "min": null,
+            "max": null,
+            "grado": 9
+          },
+          {
+            "n": 0,
+            "promedio": null,
+            "mediana": null,
+            "min": null,
+            "max": null,
+            "grado": 10
+          },
+          {
+            "n": 0,
+            "promedio": null,
+            "mediana": null,
+            "min": null,
+            "max": null,
+            "grado": 11
+          }
+        ],
+        "histograma_por_grado": [
+          {
+            "grado": 9,
+            "histograma": [
+              {
+                "label": "0-20",
+                "value": 0
+              },
+              {
+                "label": "20-40",
+                "value": 0
+              },
+              {
+                "label": "40-60",
+                "value": 0
+              },
+              {
+                "label": "60-80",
+                "value": 0
+              },
+              {
+                "label": "80-100",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "grado": 10,
+            "histograma": [
+              {
+                "label": "0-20",
+                "value": 0
+              },
+              {
+                "label": "20-40",
+                "value": 0
+              },
+              {
+                "label": "40-60",
+                "value": 0
+              },
+              {
+                "label": "60-80",
+                "value": 0
+              },
+              {
+                "label": "80-100",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "grado": 11,
+            "histograma": [
+              {
+                "label": "0-20",
+                "value": 0
+              },
+              {
+                "label": "20-40",
+                "value": 0
+              },
+              {
+                "label": "40-60",
+                "value": 0
+              },
+              {
+                "label": "60-80",
+                "value": 0
+              },
+              {
+                "label": "80-100",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

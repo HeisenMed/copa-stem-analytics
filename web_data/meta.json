@@ -1,0 +1,30 @@
+{
+  "proyecto": "La Copa STEM",
+  "generado_en": "2026-06-07T23:30:17.417741+00:00",
+  "fuente": "Supabase (export CSV)",
+  "totales": {
+    "inscritos": 1930,
+    "resultados_registrados": 1439,
+    "presentaron_prueba": 1203,
+    "colegios": 13,
+    "municipios": 3
+  },
+  "catalogos": {
+    "municipios": [
+      "Bello",
+      "Copacabana",
+      "Girardota"
+    ],
+    "grados": [
+      9,
+      10,
+      11
+    ],
+    "niveles": [
+      "Ninguna",
+      "Básica",
+      "Intermedia",
+      "Avanzada"
+    ]
+  }
+}

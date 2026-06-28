@@ -1,0 +1,296 @@
+{
+  "generado_en": "2026-06-07T23:30:17.417741+00:00",
+  "por_municipio": [
+    {
+      "label": "Copacabana",
+      "value": 1217
+    },
+    {
+      "label": "Girardota",
+      "value": 712
+    },
+    {
+      "label": "Bello",
+      "value": 1
+    }
+  ],
+  "por_tipo_institucion": [
+    {
+      "label": "Pública",
+      "value": 1418
+    },
+    {
+      "label": "Privada",
+      "value": 512
+    }
+  ],
+  "por_grado": [
+    {
+      "label": "9",
+      "value": 713
+    },
+    {
+      "label": "10",
+      "value": 646
+    },
+    {
+      "label": "11",
+      "value": 571
+    }
+  ],
+  "por_genero": [
+    {
+      "label": "Femenino",
+      "value": 961
+    },
+    {
+      "label": "Masculino",
+      "value": 952
+    },
+    {
+      "label": "Prefiero no decirlo",
+      "value": 10
+    },
+    {
+      "label": "No binario",
+      "value": 7
+    }
+  ],
+  "por_estrato": [
+    {
+      "label": "1",
+      "value": 127
+    },
+    {
+      "label": "2",
+      "value": 947
+    },
+    {
+      "label": "3",
+      "value": 725
+    },
+    {
+      "label": "4",
+      "value": 110
+    },
+    {
+      "label": "5",
+      "value": 16
+    },
+    {
+      "label": "6",
+      "value": 5
+    }
+  ],
+  "por_jornada": [
+    {
+      "label": "Mañana",
+      "value": 1548
+    },
+    {
+      "label": "Única",
+      "value": 377
+    },
+    {
+      "label": "Tarde",
+      "value": 5
+    }
+  ],
+  "nivel_programacion": [
+    {
+      "label": "Ninguna",
+      "value": 1028
+    },
+    {
+      "label": "Básica",
+      "value": 721
+    },
+    {
+      "label": "Intermedia",
+      "value": 172
+    },
+    {
+      "label": "Avanzada",
+      "value": 9
+    }
+  ],
+  "nivel_robotica": [
+    {
+      "label": "Ninguna",
+      "value": 1502
+    },
+    {
+      "label": "Básica",
+      "value": 373
+    },
+    {
+      "label": "Intermedia",
+      "value": 54
+    },
+    {
+      "label": "Avanzada",
+      "value": 1
+    }
+  ],
+  "participacion_olimpiadas": [
+    {
+      "label": "No",
+      "value": 1717
+    },
+    {
+      "label": "Sí",
+      "value": 213
+    }
+  ],
+  "recursos_casa": {
+    "computador": [
+      {
+        "label": "Sí, propio",
+        "value": 999
+      },
+      {
+        "label": "No",
+        "value": 543
+      },
+      {
+        "label": "Sí, compartido",
+        "value": 388
+      }
+    ],
+    "internet": [
+      {
+        "label": "Sí, estable",
+        "value": 1674
+      },
+      {
+        "label": "Sí, intermitente",
+        "value": 180
+      },
+      {
+        "label": "No",
+        "value": 76
+      }
+    ]
+  },
+  "top_areas_interes": [
+    {
+      "label": "Artes",
+      "value": 891
+    },
+    {
+      "label": "Inteligencia Artificial",
+      "value": 689
+    },
+    {
+      "label": "Programación",
+      "value": 640
+    },
+    {
+      "label": "Cultura",
+      "value": 577
+    },
+    {
+      "label": "Matemáticas",
+      "value": 570
+    },
+    {
+      "label": "Ingeniería",
+      "value": 453
+    },
+    {
+      "label": "Ciencias Naturales",
+      "value": 445
+    },
+    {
+      "label": "Robótica",
+      "value": 385
+    },
+    {
+      "label": "Otro",
+      "value": 313
+    }
+  ],
+  "top_herramientas": [
+    {
+      "label": "Ninguna",
+      "value": 739
+    },
+    {
+      "label": "Roblox Studio",
+      "value": 577
+    },
+    {
+      "label": "HTML",
+      "value": 543
+    },
+    {
+      "label": "JavaScript",
+      "value": 483
+    },
+    {
+      "label": "Python",
+      "value": 475
+    },
+    {
+      "label": "CSS",
+      "value": 398
+    },
+    {
+      "label": "Minecraft Education",
+      "value": 383
+    },
+    {
+      "label": "Arduino",
+      "value": 218
+    },
+    {
+      "label": "micro:bit",
+      "value": 191
+    },
+    {
+      "label": "Scratch",
+      "value": 183
+    }
+  ],
+  "interes_prog_robotica": [
+    {
+      "nivel": 1,
+      "label": "1 · Nada interesado/a",
+      "value": 274
+    },
+    {
+      "nivel": 2,
+      "label": "2 · Poco interesado/a",
+      "value": 441
+    },
+    {
+      "nivel": 3,
+      "label": "3 · Moderadamente interesado/a",
+      "value": 729
+    },
+    {
+      "nivel": 4,
+      "label": "4 · Bastante interesado/a",
+      "value": 293
+    },
+    {
+      "nivel": 5,
+      "label": "5 · Muy interesado/a",
+      "value": 192
+    }
+  ],
+  "interes_promedio_por_grado": [
+    {
+      "grado": 9,
+      "promedio": 2.87
+    },
+    {
+      "grado": 10,
+      "promedio": 2.91
+    },
+    {
+      "grado": 11,
+      "promedio": 2.71
+    }
+  ]
+}

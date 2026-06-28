@@ -1,0 +1,108 @@
+{
+  "proyecto": "La Copa STEM",
+  "generado_en": "2026-06-07T23:30:17.417741+00:00",
+  "version": "1.0",
+  "datasets": {
+    "meta": "meta.json",
+    "kpis_global": "kpis_global.json",
+    "inscripciones_resumen": "inscripciones_resumen.json",
+    "resultados_resumen": "resultados_resumen.json",
+    "colegios": "colegios.json",
+    "comparativas": "comparativas.json",
+    "ranking_estudiantes": "ranking_estudiantes.json"
+  },
+  "charts_sugeridos": {
+    "por_municipio": "donut",
+    "por_tipo_institucion": "donut",
+    "por_genero": "donut",
+    "top_areas_interes": "donut",
+    "top_herramientas": "donut",
+    "por_grado": "bar",
+    "por_estrato": "bar",
+    "nivel_programacion": "bar",
+    "nivel_robotica": "bar",
+    "interes_prog_robotica": "bar_ordinal",
+    "interes_promedio_por_grado": "bar",
+    "histograma_puntaje": "histogram",
+    "histograma_por_grado": "histogram",
+    "por_grado_puntaje": "bar",
+    "boxplot_por_grado": "boxplot",
+    "boxplot_por_colegio": "boxplot",
+    "tiempo_vs_puntaje": "scatter",
+    "ranking_promedio_colegio": "bar_horizontal",
+    "sobresalientes_por_colegio": "bar_horizontal",
+    "riesgo_por_colegio": "bar_horizontal",
+    "integridad_colegios": "bar_horizontal",
+    "publico_privado_por_municipio": "stacked_bar",
+    "genero_por_municipio": "stacked_bar",
+    "nivel_programacion_por_grado": "stacked_bar"
+  },
+  "colegios_detalle": [
+    {
+      "slug": "i-e-jose-miguel-de-restrepo-y-puerta",
+      "nombre": "I.E. José Miguel de Restrepo y Puerta",
+      "archivo": "colegios_detalle/i-e-jose-miguel-de-restrepo-y-puerta.json"
+    },
+    {
+      "slug": "i-e-san-luis-gonzaga",
+      "nombre": "I.E. San Luis Gonzaga",
+      "archivo": "colegios_detalle/i-e-san-luis-gonzaga.json"
+    },
+    {
+      "slug": "i-e-presbitero-bernardo-montoya-giraldo",
+      "nombre": "I. E. Presbítero Bernardo Montoya Giraldo",
+      "archivo": "colegios_detalle/i-e-presbitero-bernardo-montoya-giraldo.json"
+    },
+    {
+      "slug": "i-e-emiliano-garcia",
+      "nombre": "I.E. Emiliano García",
+      "archivo": "colegios_detalle/i-e-emiliano-garcia.json"
+    },
+    {
+      "slug": "i-e-atanasio-girardot",
+      "nombre": "I.E. Atanasio Girardot",
+      "archivo": "colegios_detalle/i-e-atanasio-girardot.json"
+    },
+    {
+      "slug": "colegio-cooperativo-juan-del-corral",
+      "nombre": "Colegio Cooperativo Juan del Corral",
+      "archivo": "colegios_detalle/colegio-cooperativo-juan-del-corral.json"
+    },
+    {
+      "slug": "colegio-juan-bernardone",
+      "nombre": "Colegio Juan Bernardone",
+      "archivo": "colegios_detalle/colegio-juan-bernardone.json"
+    },
+    {
+      "slug": "instituto-parroquial-nuestra-senora-de-la-presentacion",
+      "nombre": "Instituto Parroquial Nuestra Señora de la Presentación",
+      "archivo": "colegios_detalle/instituto-parroquial-nuestra-senora-de-la-presentacion.json"
+    },
+    {
+      "slug": "colegio-neosistemas",
+      "nombre": "Colegio Neosistemas",
+      "archivo": "colegios_detalle/colegio-neosistemas.json"
+    },
+    {
+      "slug": "colegio-san-rafael",
+      "nombre": "Colegio San Rafael",
+      "archivo": "colegios_detalle/colegio-san-rafael.json"
+    },
+    {
+      "slug": "colegio-nuestra-senora-del-rosario",
+      "nombre": "Colegio Nuestra Señora del Rosario",
+      "archivo": "colegios_detalle/colegio-nuestra-senora-del-rosario.json"
+    },
+    {
+      "slug": "i-e-gabriela-mistral",
+      "nombre": "I.E. Gabriela Mistral",
+      "archivo": "colegios_detalle/i-e-gabriela-mistral.json"
+    },
+    {
+      "slug": "i-e-carlos-perez-mejia",
+      "nombre": "I.E. Carlos Pérez Mejía",
+      "archivo": "colegios_detalle/i-e-carlos-perez-mejia.json"
+    }
+  ],
+  "nota_pii": "Los archivos en colegios_detalle/ contienen datos personales; servir únicamente detrás de autenticación por colegio."
+}

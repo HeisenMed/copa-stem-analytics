@@ -1,0 +1,354 @@
+{
+  "generado_en": "2026-06-07T23:30:17.417741+00:00",
+  "publico_privado_por_municipio": {
+    "categorias": [
+      "Privada",
+      "Pública"
+    ],
+    "datos": [
+      {
+        "grupo": "Copacabana",
+        "Privada": 182,
+        "Pública": 1035
+      },
+      {
+        "grupo": "Girardota",
+        "Privada": 330,
+        "Pública": 382
+      },
+      {
+        "grupo": "Bello",
+        "Privada": 0,
+        "Pública": 1
+      }
+    ]
+  },
+  "genero_por_municipio": {
+    "categorias": [
+      "Femenino",
+      "Masculino",
+      "No binario",
+      "Prefiero no decirlo"
+    ],
+    "datos": [
+      {
+        "grupo": "Copacabana",
+        "Femenino": 596,
+        "Masculino": 613,
+        "No binario": 3,
+        "Prefiero no decirlo": 5
+      },
+      {
+        "grupo": "Girardota",
+        "Femenino": 365,
+        "Masculino": 339,
+        "No binario": 4,
+        "Prefiero no decirlo": 4
+      },
+      {
+        "grupo": "Bello",
+        "Femenino": 0,
+        "Masculino": 0,
+        "No binario": 0,
+        "Prefiero no decirlo": 1
+      }
+    ]
+  },
+  "nivel_programacion_por_grado": {
+    "categorias": [
+      "Avanzada",
+      "Básica",
+      "Intermedia",
+      "Ninguna"
+    ],
+    "datos": [
+      {
+        "grupo": "9",
+        "Avanzada": 1,
+        "Básica": 248,
+        "Intermedia": 58,
+        "Ninguna": 406
+      },
+      {
+        "grupo": "10",
+        "Avanzada": 3,
+        "Básica": 257,
+        "Intermedia": 53,
+        "Ninguna": 333
+      },
+      {
+        "grupo": "11",
+        "Avanzada": 5,
+        "Básica": 216,
+        "Intermedia": 61,
+        "Ninguna": 289
+      }
+    ]
+  },
+  "ranking_promedio_colegio": [
+    {
+      "label": "Colegio Neosistemas",
+      "value": 64.6
+    },
+    {
+      "label": "I.E. Emiliano García",
+      "value": 58.3
+    },
+    {
+      "label": "Instituto Parroquial Nuestra Señora de la Presentación",
+      "value": 47.0
+    },
+    {
+      "label": "I.E. Atanasio Girardot",
+      "value": 46.8
+    },
+    {
+      "label": "I.E. José Miguel de Restrepo y Puerta",
+      "value": 46.5
+    },
+    {
+      "label": "Colegio Cooperativo Juan del Corral",
+      "value": 40.2
+    },
+    {
+      "label": "Colegio Nuestra Señora del Rosario",
+      "value": 39.3
+    },
+    {
+      "label": "I.E. San Luis Gonzaga",
+      "value": 37.7
+    },
+    {
+      "label": "I. E. Presbítero Bernardo Montoya Giraldo",
+      "value": 33.2
+    }
+  ],
+  "sobresalientes_por_colegio": [
+    {
+      "label": "Colegio Neosistemas",
+      "value": 30.1
+    },
+    {
+      "label": "I.E. Emiliano García",
+      "value": 25.2
+    },
+    {
+      "label": "Instituto Parroquial Nuestra Señora de la Presentación",
+      "value": 12.5
+    },
+    {
+      "label": "I.E. Atanasio Girardot",
+      "value": 11.8
+    },
+    {
+      "label": "I.E. José Miguel de Restrepo y Puerta",
+      "value": 11.6
+    },
+    {
+      "label": "I.E. San Luis Gonzaga",
+      "value": 8.2
+    },
+    {
+      "label": "Colegio Nuestra Señora del Rosario",
+      "value": 7.3
+    },
+    {
+      "label": "Colegio Cooperativo Juan del Corral",
+      "value": 4.5
+    },
+    {
+      "label": "I. E. Presbítero Bernardo Montoya Giraldo",
+      "value": 2.7
+    }
+  ],
+  "riesgo_por_colegio": [
+    {
+      "label": "Colegio Cooperativo Juan del Corral",
+      "value": 5.61
+    },
+    {
+      "label": "I.E. San Luis Gonzaga",
+      "value": 4.58
+    },
+    {
+      "label": "Instituto Parroquial Nuestra Señora de la Presentación",
+      "value": 1.42
+    },
+    {
+      "label": "I.E. Atanasio Girardot",
+      "value": 0.82
+    },
+    {
+      "label": "Colegio Nuestra Señora del Rosario",
+      "value": 0.63
+    },
+    {
+      "label": "I. E. Presbítero Bernardo Montoya Giraldo",
+      "value": 0.47
+    },
+    {
+      "label": "Colegio Neosistemas",
+      "value": 0.0
+    },
+    {
+      "label": "I.E. Emiliano García",
+      "value": 0.0
+    },
+    {
+      "label": "I.E. José Miguel de Restrepo y Puerta",
+      "value": 0.0
+    },
+    {
+      "label": "I.E. Gabriela Mistral",
+      "value": 0.0
+    }
+  ],
+  "boxplot_por_colegio": [
+    {
+      "label": "Colegio Neosistemas",
+      "min": 20.0,
+      "q1": 45.0,
+      "mediana": 65.0,
+      "q3": 85.0,
+      "max": 100.0,
+      "n": 73
+    },
+    {
+      "label": "I.E. Emiliano García",
+      "min": 0.0,
+      "q1": 40.0,
+      "mediana": 60.0,
+      "q3": 77.5,
+      "max": 100.0,
+      "n": 155
+    },
+    {
+      "label": "I.E. Atanasio Girardot",
+      "min": 5.0,
+      "q1": 25.0,
+      "mediana": 50.0,
+      "q3": 70.0,
+      "max": 95.0,
+      "n": 17
+    },
+    {
+      "label": "I.E. José Miguel de Restrepo y Puerta",
+      "min": 5.0,
+      "q1": 25.0,
+      "mediana": 45.0,
+      "q3": 65.0,
+      "max": 100.0,
+      "n": 310
+    },
+    {
+      "label": "Instituto Parroquial Nuestra Señora de la Presentación",
+      "min": 10.0,
+      "q1": 30.0,
+      "mediana": 45.0,
+      "q3": 60.0,
+      "max": 100.0,
+      "n": 88
+    },
+    {
+      "label": "Colegio Cooperativo Juan del Corral",
+      "min": 0.0,
+      "q1": 21.2,
+      "mediana": 35.0,
+      "q3": 55.0,
+      "max": 90.0,
+      "n": 110
+    },
+    {
+      "label": "Colegio Nuestra Señora del Rosario",
+      "min": 10.0,
+      "q1": 25.0,
+      "mediana": 35.0,
+      "q3": 45.0,
+      "max": 85.0,
+      "n": 41
+    },
+    {
+      "label": "I.E. San Luis Gonzaga",
+      "min": 0.0,
+      "q1": 20.0,
+      "mediana": 35.0,
+      "q3": 50.0,
+      "max": 100.0,
+      "n": 146
+    },
+    {
+      "label": "I. E. Presbítero Bernardo Montoya Giraldo",
+      "min": 0.0,
+      "q1": 20.0,
+      "mediana": 30.0,
+      "q3": 40.0,
+      "max": 95.0,
+      "n": 263
+    }
+  ],
+  "integridad_colegios": [
+    {
+      "label": "I.E. San Luis Gonzaga",
+      "con_alertas": 94,
+      "casos_a_revisar": 2
+    },
+    {
+      "label": "Colegio Cooperativo Juan del Corral",
+      "con_alertas": 28,
+      "casos_a_revisar": 0
+    },
+    {
+      "label": "I. E. Presbítero Bernardo Montoya Giraldo",
+      "con_alertas": 28,
+      "casos_a_revisar": 2
+    },
+    {
+      "label": "Instituto Parroquial Nuestra Señora de la Presentación",
+      "con_alertas": 13,
+      "casos_a_revisar": 0
+    },
+    {
+      "label": "Colegio Nuestra Señora del Rosario",
+      "con_alertas": 8,
+      "casos_a_revisar": 0
+    },
+    {
+      "label": "I.E. Atanasio Girardot",
+      "con_alertas": 5,
+      "casos_a_revisar": 0
+    },
+    {
+      "label": "I.E. Emiliano García",
+      "con_alertas": 0,
+      "casos_a_revisar": 5
+    },
+    {
+      "label": "I.E. José Miguel de Restrepo y Puerta",
+      "con_alertas": 0,
+      "casos_a_revisar": 2
+    }
+  ],
+  "por_municipio": [
+    {
+      "municipio": "Copacabana",
+      "inscritos": 1217,
+      "presentaron": 827,
+      "promedio": 39.9,
+      "colegios": 6
+    },
+    {
+      "municipio": "Girardota",
+      "inscritos": 712,
+      "presentaron": 373,
+      "promedio": 54.2,
+      "colegios": 6
+    },
+    {
+      "municipio": "Bello",
+      "inscritos": 1,
+      "presentaron": 0,
+      "promedio": null,
+      "colegios": 1
+    }
+  ]
+}

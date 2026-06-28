@@ -1,0 +1,6119 @@
+{
+  "generado_en": "2026-06-07T23:30:17.417741+00:00",
+  "global": {
+    "n": 1203,
+    "promedio": 44.4,
+    "mediana": 40.0,
+    "min": 0.0,
+    "max": 100.0,
+    "aprob_60": 29.8
+  },
+  "histograma_puntaje": [
+    {
+      "label": "0-20",
+      "value": 257
+    },
+    {
+      "label": "20-40",
+      "value": 380
+    },
+    {
+      "label": "40-60",
+      "value": 276
+    },
+    {
+      "label": "60-80",
+      "value": 188
+    },
+    {
+      "label": "80-100",
+      "value": 102
+    }
+  ],
+  "por_grado": [
+    {
+      "n": 395,
+      "promedio": 40.4,
+      "mediana": 35.0,
+      "min": 0.0,
+      "max": 100.0,
+      "aprob_60": 23.8,
+      "grado": 9
+    },
+    {
+      "n": 446,
+      "promedio": 42.7,
+      "mediana": 40.0,
+      "min": 0.0,
+      "max": 100.0,
+      "aprob_60": 28.3,
+      "grado": 10
+    },
+    {
+      "n": 362,
+      "promedio": 50.6,
+      "mediana": 50.0,
+      "min": 5.0,
+      "max": 100.0,
+      "aprob_60": 38.4,
+      "grado": 11
+    }
+  ],
+  "boxplot_por_grado": [
+    {
+      "grado": 9,
+      "min": 0.0,
+      "q1": 20.0,
+      "mediana": 35.0,
+      "q3": 55.0,
+      "max": 100.0,
+      "n": 395
+    },
+    {
+      "grado": 10,
+      "min": 0.0,
+      "q1": 25.0,
+      "mediana": 40.0,
+      "q3": 60.0,
+      "max": 100.0,
+      "n": 446
+    },
+    {
+      "grado": 11,
+      "min": 5.0,
+      "q1": 30.0,
+      "mediana": 50.0,
+      "q3": 70.0,
+      "max": 100.0,
+      "n": 362
+    }
+  ],
+  "tiempo_vs_puntaje": [
+    {
+      "tiempo": 20.0,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 42.6,
+      "puntaje": 85,
+      "revisar": false
+    },
+    {
+      "tiempo": 24.9,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 1.9,
+      "puntaje": 0,
+      "revisar": false
+    },
+    {
+      "tiempo": 55.7,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 59.1,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 1.5,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 1.6,
+      "puntaje": 5,
+      "revisar": false
+    },
+    {
+      "tiempo": 59.9,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 11.4,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 4.0,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 12.1,
+      "puntaje": 80,
+      "revisar": false
+    },
+    {
+      "tiempo": 54.0,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 13.4,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 13.0,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 15.0,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 13.0,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 13.9,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 16.2,
+      "puntaje": 80,
+      "revisar": false
+    },
+    {
+      "tiempo": 17.8,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 9.0,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 16.2,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 9.4,
+      "puntaje": 80,
+      "revisar": true
+    },
+    {
+      "tiempo": 72.6,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 2.4,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 5.3,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 22.4,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 14.5,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 75.6,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 10.9,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 10.5,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 15.2,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 23.9,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 14.5,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 5.4,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 26.8,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 9.6,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 81.4,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 19.2,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 24.2,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 26.5,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 30.8,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 32.2,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 22.5,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 31.2,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 22.5,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 22.2,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 6.1,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 8.8,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 3.3,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 3.8,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 8.0,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 1.6,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 4.7,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 9.2,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 10.7,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 7.7,
+      "puntaje": 95,
+      "revisar": true
+    },
+    {
+      "tiempo": 13.7,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 67.5,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 11.5,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 17.7,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 10.3,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 12.5,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 23.5,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 11.3,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 13.1,
+      "puntaje": 5,
+      "revisar": false
+    },
+    {
+      "tiempo": 23.8,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 13.9,
+      "puntaje": 5,
+      "revisar": false
+    },
+    {
+      "tiempo": 5.7,
+      "puntaje": 5,
+      "revisar": false
+    },
+    {
+      "tiempo": 16.4,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 15.9,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 22.2,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 15.5,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 15.4,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 14.9,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 18.5,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 21.9,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 19.1,
+      "puntaje": 5,
+      "revisar": false
+    },
+    {
+      "tiempo": 19.3,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 19.8,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 23.4,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 26.7,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 18.9,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 24.6,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 34.4,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 38.4,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 25.9,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 20.8,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 26.3,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 38.9,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 7.0,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 31.5,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 19.3,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 15.2,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 28.3,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 28.2,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 39.0,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 24.9,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 28.8,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 30.3,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 25.6,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 30.1,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 30.9,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 26.7,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 42.5,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 42.0,
+      "puntaje": 90,
+      "revisar": false
+    },
+    {
+      "tiempo": 14.6,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 13.6,
+      "puntaje": 5,
+      "revisar": false
+    },
+    {
+      "tiempo": 14.4,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 19.1,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 23.8,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 20.2,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 9.8,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 21.4,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 23.7,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 22.1,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 18.6,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 15.0,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 23.9,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 23.5,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 24.6,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 18.0,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 27.2,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 23.5,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 20.4,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 28.4,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 24.9,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 17.0,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 32.0,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 29.6,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 34.8,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 31.2,
+      "puntaje": 0,
+      "revisar": false
+    },
+    {
+      "tiempo": 41.2,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 34.7,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 41.2,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 9.8,
+      "puntaje": 100,
+      "revisar": true
+    },
+    {
+      "tiempo": 9.4,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 8.0,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 12.7,
+      "puntaje": 90,
+      "revisar": false
+    },
+    {
+      "tiempo": 11.3,
+      "puntaje": 90,
+      "revisar": false
+    },
+    {
+      "tiempo": 13.0,
+      "puntaje": 100,
+      "revisar": false
+    },
+    {
+      "tiempo": 19.4,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 15.7,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 16.2,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 20.0,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 10.0,
+      "puntaje": 90,
+      "revisar": false
+    },
+    {
+      "tiempo": 10.0,
+      "puntaje": 100,
+      "revisar": false
+    },
+    {
+      "tiempo": 9.4,
+      "puntaje": 90,
+      "revisar": true
+    },
+    {
+      "tiempo": 23.2,
+      "puntaje": 85,
+      "revisar": false
+    },
+    {
+      "tiempo": 11.2,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 6.3,
+      "puntaje": 85,
+      "revisar": true
+    },
+    {
+      "tiempo": 10.2,
+      "puntaje": 85,
+      "revisar": false
+    },
+    {
+      "tiempo": 25.1,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 27.4,
+      "puntaje": 95,
+      "revisar": false
+    },
+    {
+      "tiempo": 27.6,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 18.6,
+      "puntaje": 100,
+      "revisar": false
+    },
+    {
+      "tiempo": 19.6,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 32.1,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 23.9,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 20.4,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 34.7,
+      "puntaje": 80,
+      "revisar": false
+    },
+    {
+      "tiempo": 10.6,
+      "puntaje": 100,
+      "revisar": false
+    },
+    {
+      "tiempo": 36.7,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 13.3,
+      "puntaje": 95,
+      "revisar": false
+    },
+    {
+      "tiempo": 26.2,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 13.3,
+      "puntaje": 85,
+      "revisar": false
+    },
+    {
+      "tiempo": 15.6,
+      "puntaje": 90,
+      "revisar": false
+    },
+    {
+      "tiempo": 28.0,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 28.1,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 14.4,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 26.1,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 29.4,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 25.2,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 18.3,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 33.4,
+      "puntaje": 100,
+      "revisar": false
+    },
+    {
+      "tiempo": 32.0,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 21.0,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 23.6,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 18.3,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 20.6,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 8.1,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 35.9,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 36.1,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 27.8,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 22.7,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 48.5,
+      "puntaje": 100,
+      "revisar": false
+    },
+    {
+      "tiempo": 8.8,
+      "puntaje": 80,
+      "revisar": true
+    },
+    {
+      "tiempo": 40.0,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 27.4,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 29.9,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 42.5,
+      "puntaje": 100,
+      "revisar": false
+    },
+    {
+      "tiempo": 34.3,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 32.2,
+      "puntaje": 80,
+      "revisar": false
+    },
+    {
+      "tiempo": 40.4,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 39.6,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 24.0,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 23.7,
+      "puntaje": 5,
+      "revisar": false
+    },
+    {
+      "tiempo": 0.8,
+      "puntaje": 0,
+      "revisar": false
+    },
+    {
+      "tiempo": 45.3,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 44.3,
+      "puntaje": 100,
+      "revisar": false
+    },
+    {
+      "tiempo": 59.0,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 44.8,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 61.1,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 10.0,
+      "puntaje": 100,
+      "revisar": false
+    },
+    {
+      "tiempo": 10.0,
+      "puntaje": 100,
+      "revisar": false
+    },
+    {
+      "tiempo": 10.2,
+      "puntaje": 90,
+      "revisar": false
+    },
+    {
+      "tiempo": 60.0,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 48.1,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 7.0,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 41.7,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 14.2,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 16.1,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 16.2,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 11.6,
+      "puntaje": 90,
+      "revisar": false
+    },
+    {
+      "tiempo": 17.9,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 15.3,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 12.6,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 19.3,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 13.5,
+      "puntaje": 100,
+      "revisar": false
+    },
+    {
+      "tiempo": 19.6,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 42.9,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 13.8,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 9.5,
+      "puntaje": 90,
+      "revisar": true
+    },
+    {
+      "tiempo": 16.3,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 47.9,
+      "puntaje": 85,
+      "revisar": false
+    },
+    {
+      "tiempo": 21.5,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 27.3,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 53.1,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 13.1,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 54.0,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 13.2,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 28.4,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 31.8,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 6.2,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 18.4,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 19.0,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 21.4,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 12.3,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 21.3,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 12.3,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 23.2,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 35.8,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 22.4,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 28.3,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 22.1,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 27.2,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 26.5,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 31.8,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 34.0,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 32.1,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 31.0,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 34.5,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 36.4,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 37.8,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 36.7,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 40.6,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 40.0,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 40.4,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 45.4,
+      "puntaje": 100,
+      "revisar": false
+    },
+    {
+      "tiempo": 28.5,
+      "puntaje": 80,
+      "revisar": false
+    },
+    {
+      "tiempo": 49.6,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 53.0,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 8.5,
+      "puntaje": 100,
+      "revisar": true
+    },
+    {
+      "tiempo": 8.5,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 10.0,
+      "puntaje": 95,
+      "revisar": false
+    },
+    {
+      "tiempo": 12.8,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 18.8,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 16.2,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 22.4,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 22.9,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 25.5,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 21.4,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 21.0,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 22.9,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 26.8,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 29.6,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 32.6,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 33.8,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 8.8,
+      "puntaje": 85,
+      "revisar": true
+    },
+    {
+      "tiempo": 20.8,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 35.5,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 33.6,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 34.5,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 14.8,
+      "puntaje": 80,
+      "revisar": false
+    },
+    {
+      "tiempo": 37.1,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 32.3,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 37.1,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 35.3,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 13.0,
+      "puntaje": 90,
+      "revisar": false
+    },
+    {
+      "tiempo": 14.8,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 39.8,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 39.2,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 40.9,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 40.2,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 17.2,
+      "puntaje": 85,
+      "revisar": false
+    },
+    {
+      "tiempo": 28.1,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 43.6,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 43.6,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 38.2,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 43.5,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 16.0,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 40.4,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 24.2,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 46.2,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 46.6,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 42.2,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 19.1,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 34.8,
+      "puntaje": 95,
+      "revisar": false
+    },
+    {
+      "tiempo": 20.1,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 23.0,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 23.1,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 26.6,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 22.9,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 24.5,
+      "puntaje": 85,
+      "revisar": false
+    },
+    {
+      "tiempo": 23.7,
+      "puntaje": 95,
+      "revisar": false
+    },
+    {
+      "tiempo": 27.0,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 29.5,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 47.6,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 46.7,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 26.6,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 39.8,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 31.3,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 51.2,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 42.6,
+      "puntaje": 90,
+      "revisar": false
+    },
+    {
+      "tiempo": 28.9,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 33.4,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 49.6,
+      "puntaje": 80,
+      "revisar": false
+    },
+    {
+      "tiempo": 30.3,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 28.6,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 36.5,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 58.4,
+      "puntaje": 80,
+      "revisar": false
+    },
+    {
+      "tiempo": 38.2,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 40.0,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 39.2,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 53.8,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 41.1,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 38.5,
+      "puntaje": 90,
+      "revisar": false
+    },
+    {
+      "tiempo": 43.4,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 41.1,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 22.4,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 42.5,
+      "puntaje": 80,
+      "revisar": false
+    },
+    {
+      "tiempo": 42.2,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 69.4,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 49.5,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 66.9,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 49.2,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 72.2,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 57.4,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 66.3,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 59.3,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 82.6,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 68.4,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 21.6,
+      "puntaje": 85,
+      "revisar": false
+    },
+    {
+      "tiempo": 31.9,
+      "puntaje": 85,
+      "revisar": false
+    },
+    {
+      "tiempo": 32.2,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 37.0,
+      "puntaje": 80,
+      "revisar": false
+    },
+    {
+      "tiempo": 39.5,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 42.2,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 42.8,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 43.0,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 44.8,
+      "puntaje": 100,
+      "revisar": false
+    },
+    {
+      "tiempo": 47.8,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 49.3,
+      "puntaje": 95,
+      "revisar": false
+    },
+    {
+      "tiempo": 54.6,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 61.7,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 57.9,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 58.1,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 62.6,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 63.2,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 11.9,
+      "puntaje": 90,
+      "revisar": false
+    },
+    {
+      "tiempo": 67.2,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 69.7,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 20.6,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 73.8,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 21.7,
+      "puntaje": 90,
+      "revisar": false
+    },
+    {
+      "tiempo": 22.2,
+      "puntaje": 80,
+      "revisar": false
+    },
+    {
+      "tiempo": 75.0,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 21.4,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 56.8,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 26.7,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 27.2,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 25.2,
+      "puntaje": 90,
+      "revisar": false
+    },
+    {
+      "tiempo": 20.5,
+      "puntaje": 80,
+      "revisar": false
+    },
+    {
+      "tiempo": 27.9,
+      "puntaje": 85,
+      "revisar": false
+    },
+    {
+      "tiempo": 28.2,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 29.6,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 30.9,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 31.1,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 29.8,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 31.9,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 31.6,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 33.7,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 33.6,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 31.4,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 32.8,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 31.2,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 29.7,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 66.5,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 33.9,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 31.9,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 40.5,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 62.7,
+      "puntaje": 95,
+      "revisar": false
+    },
+    {
+      "tiempo": 64.1,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 37.6,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 39.6,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 23.8,
+      "puntaje": 85,
+      "revisar": false
+    },
+    {
+      "tiempo": 41.8,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 44.8,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 45.5,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 45.3,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 46.5,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 46.1,
+      "puntaje": 85,
+      "revisar": false
+    },
+    {
+      "tiempo": 49.1,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 50.2,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 52.9,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 53.2,
+      "puntaje": 90,
+      "revisar": false
+    },
+    {
+      "tiempo": 53.4,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 48.7,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 55.7,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 56.6,
+      "puntaje": 85,
+      "revisar": false
+    },
+    {
+      "tiempo": 55.4,
+      "puntaje": 80,
+      "revisar": false
+    },
+    {
+      "tiempo": 54.9,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 65.2,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 66.2,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 66.2,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 66.8,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 67.0,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 51.4,
+      "puntaje": 90,
+      "revisar": false
+    },
+    {
+      "tiempo": 34.0,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 57.9,
+      "puntaje": 85,
+      "revisar": false
+    },
+    {
+      "tiempo": 39.2,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 43.6,
+      "puntaje": 90,
+      "revisar": false
+    },
+    {
+      "tiempo": 42.4,
+      "puntaje": 100,
+      "revisar": false
+    },
+    {
+      "tiempo": 43.8,
+      "puntaje": 95,
+      "revisar": false
+    },
+    {
+      "tiempo": 48.5,
+      "puntaje": 95,
+      "revisar": false
+    },
+    {
+      "tiempo": 47.2,
+      "puntaje": 90,
+      "revisar": false
+    },
+    {
+      "tiempo": 50.2,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 49.3,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 50.0,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 45.0,
+      "puntaje": 90,
+      "revisar": false
+    },
+    {
+      "tiempo": 50.6,
+      "puntaje": 85,
+      "revisar": false
+    },
+    {
+      "tiempo": 54.1,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 54.2,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 58.9,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 50.4,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 59.0,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 57.5,
+      "puntaje": 85,
+      "revisar": false
+    },
+    {
+      "tiempo": 56.3,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 60.7,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 53.7,
+      "puntaje": 85,
+      "revisar": false
+    },
+    {
+      "tiempo": 66.8,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 68.3,
+      "puntaje": 80,
+      "revisar": false
+    },
+    {
+      "tiempo": 68.4,
+      "puntaje": 100,
+      "revisar": false
+    },
+    {
+      "tiempo": 73.4,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 3.9,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 11.5,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 13.4,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 17.2,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 18.8,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 16.8,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 23.7,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 22.8,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 28.0,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 17.1,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 2.7,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 16.0,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 21.6,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 2.9,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 16.8,
+      "puntaje": 100,
+      "revisar": false
+    },
+    {
+      "tiempo": 28.7,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 31.6,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 29.2,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 29.0,
+      "puntaje": 80,
+      "revisar": false
+    },
+    {
+      "tiempo": 30.4,
+      "puntaje": 80,
+      "revisar": false
+    },
+    {
+      "tiempo": 23.2,
+      "puntaje": 85,
+      "revisar": false
+    },
+    {
+      "tiempo": 33.6,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 22.0,
+      "puntaje": 95,
+      "revisar": false
+    },
+    {
+      "tiempo": 7.6,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 23.3,
+      "puntaje": 95,
+      "revisar": false
+    },
+    {
+      "tiempo": 36.0,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 35.3,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 26.2,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 23.8,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 28.3,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 18.7,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 39.0,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 33.9,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 41.8,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 43.6,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 47.4,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 37.6,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 25.1,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 22.2,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 39.7,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 7.6,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 37.0,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 26.0,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 38.8,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 42.6,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 41.1,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 11.0,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 24.3,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 41.2,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 9.3,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 55.6,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 28.2,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 43.1,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 43.2,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 31.4,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 15.0,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 33.2,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 12.2,
+      "puntaje": 100,
+      "revisar": false
+    },
+    {
+      "tiempo": 45.0,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 31.3,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 47.5,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 34.9,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 17.4,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 17.8,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 51.0,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 50.7,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 16.1,
+      "puntaje": 85,
+      "revisar": false
+    },
+    {
+      "tiempo": 19.2,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 19.2,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 37.3,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 32.6,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 35.3,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 56.0,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 65.1,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 55.4,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 55.9,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 64.8,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 24.9,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 58.6,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 57.0,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 24.9,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 41.6,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 42.8,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 28.7,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 46.8,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 70.5,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 16.1,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 58.3,
+      "puntaje": 85,
+      "revisar": false
+    },
+    {
+      "tiempo": 50.0,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 22.5,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 49.9,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 50.5,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 29.7,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 22.4,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 66.0,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 4.9,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 35.6,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 38.9,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 25.5,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 33.6,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 41.5,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 12.2,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 27.8,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 10.8,
+      "puntaje": 85,
+      "revisar": false
+    },
+    {
+      "tiempo": 40.9,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 44.0,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 16.1,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 11.6,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 14.5,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 50.2,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 48.6,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 48.6,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 48.4,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 35.2,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 36.5,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 40.4,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 36.2,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 79.4,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 54.8,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 24.4,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 31.9,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 41.0,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 26.2,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 27.8,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 26.6,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 47.4,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 31.4,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 31.6,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 63.4,
+      "puntaje": 95,
+      "revisar": false
+    },
+    {
+      "tiempo": 31.6,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 33.2,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 21.2,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 46.9,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 36.4,
+      "puntaje": 95,
+      "revisar": false
+    },
+    {
+      "tiempo": 54.3,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 36.0,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 55.4,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 45.1,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 59.2,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 9.9,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 47.4,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 51.4,
+      "puntaje": 85,
+      "revisar": false
+    },
+    {
+      "tiempo": 55.8,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 57.5,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 41.9,
+      "puntaje": 80,
+      "revisar": false
+    },
+    {
+      "tiempo": 61.6,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 70.0,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 75.0,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 1.4,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 21.4,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 6.9,
+      "puntaje": 5,
+      "revisar": false
+    },
+    {
+      "tiempo": 15.2,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 15.5,
+      "puntaje": 80,
+      "revisar": false
+    },
+    {
+      "tiempo": 13.2,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 7.3,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 16.3,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 17.5,
+      "puntaje": 85,
+      "revisar": false
+    },
+    {
+      "tiempo": 12.5,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 20.5,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 16.2,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 24.4,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 19.6,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 24.4,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 18.4,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 26.7,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 23.8,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 30.3,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 29.9,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 26.0,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 24.9,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 27.8,
+      "puntaje": 90,
+      "revisar": false
+    },
+    {
+      "tiempo": 35.6,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 17.6,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 36.4,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 38.8,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 34.0,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 40.3,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 34.2,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 41.2,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 22.1,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 47.2,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 43.2,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 27.6,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 58.9,
+      "puntaje": 85,
+      "revisar": false
+    },
+    {
+      "tiempo": 51.7,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 37.9,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 41.3,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 7.0,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 41.3,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 26.2,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 40.0,
+      "puntaje": 90,
+      "revisar": false
+    },
+    {
+      "tiempo": 33.7,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 35.0,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 35.6,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 13.0,
+      "puntaje": 5,
+      "revisar": false
+    },
+    {
+      "tiempo": 43.3,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 28.5,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 46.8,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 30.9,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 14.2,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 45.2,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 18.3,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 51.4,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 15.6,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 49.4,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 47.5,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 53.8,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 18.8,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 72.7,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 12.6,
+      "puntaje": 80,
+      "revisar": false
+    },
+    {
+      "tiempo": 26.4,
+      "puntaje": 5,
+      "revisar": false
+    },
+    {
+      "tiempo": 31.6,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 35.0,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 53.0,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 32.5,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 37.6,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 38.6,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 45.4,
+      "puntaje": 95,
+      "revisar": false
+    },
+    {
+      "tiempo": 19.1,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 14.0,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 15.2,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 13.9,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 30.2,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 21.6,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 21.3,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 24.6,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 26.8,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 27.0,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 24.0,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 33.5,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 17.7,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 24.7,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 26.0,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 24.2,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 25.8,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 30.8,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 31.9,
+      "puntaje": 80,
+      "revisar": false
+    },
+    {
+      "tiempo": 25.7,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 27.3,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 19.8,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 38.6,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 38.8,
+      "puntaje": 90,
+      "revisar": false
+    },
+    {
+      "tiempo": 36.2,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 34.3,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 38.0,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 40.4,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 83.3,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 47.7,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 41.2,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 48.0,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 45.8,
+      "puntaje": 80,
+      "revisar": false
+    },
+    {
+      "tiempo": 47.6,
+      "puntaje": 80,
+      "revisar": false
+    },
+    {
+      "tiempo": 50.7,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 51.4,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 57.1,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 57.4,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 62.2,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 69.7,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 13.0,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 14.4,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 14.6,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 20.2,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 19.0,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 23.7,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 19.8,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 20.6,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 18.7,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 24.8,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 19.9,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 23.8,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 22.8,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 22.1,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 28.6,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 22.8,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 30.7,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 29.2,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 29.4,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 25.4,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 22.5,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 28.3,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 27.0,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 29.8,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 30.0,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 36.2,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 27.4,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 32.3,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 33.2,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 33.8,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 35.5,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 10.6,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 32.4,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 36.1,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 35.1,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 45.0,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 46.5,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 46.4,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 44.1,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 40.5,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 48.9,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 48.0,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 17.0,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 15.1,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 16.5,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 16.8,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 21.8,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 55.1,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 22.9,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 20.7,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 23.2,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 22.3,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 19.3,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 26.6,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 24.0,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 26.2,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 26.5,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 28.1,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 29.2,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 28.6,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 24.7,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 29.8,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 28.4,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 30.8,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 29.7,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 30.7,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 31.8,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 33.2,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 30.0,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 39.4,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 44.0,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 50.1,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 54.1,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 54.5,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 56.0,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 62.6,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 20.4,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 17.3,
+      "puntaje": 5,
+      "revisar": false
+    },
+    {
+      "tiempo": 9.7,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 23.6,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 14.9,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 19.2,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 26.4,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 19.2,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 24.0,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 25.8,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 20.4,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 27.4,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 23.7,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 22.8,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 22.7,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 25.0,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 24.5,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 22.8,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 31.2,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 31.6,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 25.4,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 34.5,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 25.3,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 32.5,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 34.1,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 32.6,
+      "puntaje": 95,
+      "revisar": false
+    },
+    {
+      "tiempo": 23.9,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 28.5,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 25.5,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 30.3,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 30.8,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 37.8,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 30.1,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 34.8,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 40.0,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 35.0,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 41.0,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 40.2,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 36.2,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 42.5,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 42.6,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 39.2,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 47.2,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 41.0,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 17.4,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 41.8,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 49.6,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 40.4,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 45.9,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 48.9,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 56.9,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 38.3,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 21.1,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 25.6,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 23.4,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 29.3,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 30.7,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 30.4,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 31.9,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 34.4,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 35.6,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 36.9,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 34.6,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 37.4,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 39.1,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 38.0,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 42.0,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 46.8,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 45.5,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 49.2,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 52.2,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 44.8,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 52.4,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 51.4,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 47.1,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 54.3,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 55.3,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 56.6,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 57.1,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 58.5,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 63.2,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 60.9,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 61.7,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 60.6,
+      "puntaje": 90,
+      "revisar": false
+    },
+    {
+      "tiempo": 60.6,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 6.0,
+      "puntaje": 80,
+      "revisar": true
+    },
+    {
+      "tiempo": 43.7,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 9.5,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 16.2,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 5.6,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 6.5,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 7.3,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 9.1,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 20.8,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 12.0,
+      "puntaje": 0,
+      "revisar": false
+    },
+    {
+      "tiempo": 21.6,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 11.5,
+      "puntaje": 80,
+      "revisar": false
+    },
+    {
+      "tiempo": 12.6,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 30.1,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 23.9,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 13.9,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 28.6,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 25.5,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 18.3,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 18.6,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 27.1,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 7.2,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 9.4,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 34.1,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 31.6,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 24.3,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 19.6,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 19.8,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 22.6,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 23.1,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 21.7,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 24.4,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 32.4,
+      "puntaje": 0,
+      "revisar": false
+    },
+    {
+      "tiempo": 25.4,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 26.2,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 34.7,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 39.6,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 29.3,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 27.1,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 28.6,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 40.0,
+      "puntaje": 85,
+      "revisar": false
+    },
+    {
+      "tiempo": 19.5,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 29.7,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 37.6,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 48.3,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 31.8,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 41.3,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 39.6,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 45.2,
+      "puntaje": 5,
+      "revisar": false
+    },
+    {
+      "tiempo": 42.3,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 29.6,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 30.1,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 49.4,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 48.2,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 23.1,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 55.3,
+      "puntaje": 80,
+      "revisar": false
+    },
+    {
+      "tiempo": 57.5,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 19.9,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 9.5,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 27.7,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 28.3,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 65.4,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 25.0,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 36.5,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 54.3,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 31.7,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 18.5,
+      "puntaje": 5,
+      "revisar": false
+    },
+    {
+      "tiempo": 29.7,
+      "puntaje": 95,
+      "revisar": false
+    },
+    {
+      "tiempo": 20.4,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 33.5,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 55.9,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 16.6,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 7.5,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 28.5,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 23.2,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 19.9,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 30.0,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 18.1,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 9.5,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 79.2,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 78.1,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 11.8,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 32.8,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 28.8,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 83.7,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 12.5,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 77.8,
+      "puntaje": 85,
+      "revisar": false
+    },
+    {
+      "tiempo": 41.4,
+      "puntaje": 80,
+      "revisar": false
+    },
+    {
+      "tiempo": 13.1,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 29.1,
+      "puntaje": 95,
+      "revisar": false
+    },
+    {
+      "tiempo": 10.3,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 29.3,
+      "puntaje": 90,
+      "revisar": false
+    },
+    {
+      "tiempo": 12.5,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 14.1,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 28.8,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 66.5,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 18.8,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 33.3,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 21.0,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 18.3,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 40.7,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 40.1,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 17.1,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 19.2,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 18.8,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 9.1,
+      "puntaje": 90,
+      "revisar": true
+    },
+    {
+      "tiempo": 18.0,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 26.5,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 20.2,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 21.9,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 39.5,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 40.9,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 19.2,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 40.6,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 42.1,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 24.3,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 24.9,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 21.6,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 26.8,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 36.1,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 36.7,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 33.9,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 34.4,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 41.6,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 45.0,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 69.4,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 80.9,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 10.5,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 16.0,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 19.9,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 16.5,
+      "puntaje": 0,
+      "revisar": false
+    },
+    {
+      "tiempo": 21.8,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 22.8,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 25.3,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 26.2,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 26.3,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 27.3,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 27.9,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 27.4,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 29.6,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 30.7,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 30.1,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 35.9,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 38.8,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 42.2,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 33.3,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 38.0,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 44.3,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 44.0,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 46.7,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 48.9,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 46.3,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 44.5,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 56.6,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 53.6,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 59.4,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 58.0,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 49.1,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 60.7,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 63.6,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 64.7,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 65.3,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 65.9,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 68.5,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 71.8,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 16.1,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 22.8,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 23.4,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 23.6,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 20.9,
+      "puntaje": 80,
+      "revisar": false
+    },
+    {
+      "tiempo": 25.1,
+      "puntaje": 100,
+      "revisar": false
+    },
+    {
+      "tiempo": 26.2,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 25.4,
+      "puntaje": 5,
+      "revisar": false
+    },
+    {
+      "tiempo": 27.3,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 28.9,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 29.5,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 31.0,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 31.2,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 32.0,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 31.5,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 37.4,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 38.8,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 19.2,
+      "puntaje": 90,
+      "revisar": false
+    },
+    {
+      "tiempo": 23.7,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 46.2,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 26.2,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 26.8,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 10.8,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 23.8,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 53.6,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 36.3,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 9.4,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 40.0,
+      "puntaje": 5,
+      "revisar": false
+    },
+    {
+      "tiempo": 32.6,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 41.8,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 46.4,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 10.4,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 39.1,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 45.4,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 50.5,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 52.8,
+      "puntaje": 95,
+      "revisar": false
+    },
+    {
+      "tiempo": 25.1,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 31.9,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 34.6,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 17.2,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 21.0,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 42.2,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 48.2,
+      "puntaje": 80,
+      "revisar": false
+    },
+    {
+      "tiempo": 45.5,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 28.0,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 29.6,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 46.7,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 38.0,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 38.7,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 33.4,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 33.8,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 34.0,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 43.4,
+      "puntaje": 80,
+      "revisar": false
+    },
+    {
+      "tiempo": 53.5,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 51.7,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 55.6,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 58.4,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 57.2,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 40.4,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 49.0,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 51.4,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 45.6,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 68.9,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 51.0,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 53.5,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 49.8,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 69.7,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 54.1,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 57.1,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 56.2,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 75.6,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 74.8,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 81.9,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 82.9,
+      "puntaje": 85,
+      "revisar": false
+    },
+    {
+      "tiempo": 85.4,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 87.5,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 90.0,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 38.6,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 38.5,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 43.2,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 43.8,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 51.2,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 54.5,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 56.0,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 54.9,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 57.9,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 63.3,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 67.2,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 70.4,
+      "puntaje": 85,
+      "revisar": false
+    },
+    {
+      "tiempo": 70.8,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 70.8,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 72.9,
+      "puntaje": 85,
+      "revisar": false
+    },
+    {
+      "tiempo": 73.6,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 68.8,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 68.2,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 78.2,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 80.2,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 90.0,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 39.8,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 42.1,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 44.6,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 55.5,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 58.6,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 59.1,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 61.6,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 62.5,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 62.5,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 63.1,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 64.6,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 56.0,
+      "puntaje": 10,
+      "revisar": false
+    },
+    {
+      "tiempo": 67.0,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 81.6,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 87.6,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 90.0,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 90.0,
+      "puntaje": 80,
+      "revisar": false
+    },
+    {
+      "tiempo": 90.0,
+      "puntaje": 80,
+      "revisar": false
+    },
+    {
+      "tiempo": 86.4,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 90.0,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 46.2,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 53.2,
+      "puntaje": 85,
+      "revisar": false
+    },
+    {
+      "tiempo": 54.3,
+      "puntaje": 15,
+      "revisar": false
+    },
+    {
+      "tiempo": 62.4,
+      "puntaje": 85,
+      "revisar": false
+    },
+    {
+      "tiempo": 61.7,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 66.3,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 69.0,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 70.0,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 70.6,
+      "puntaje": 65,
+      "revisar": false
+    },
+    {
+      "tiempo": 71.2,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 71.8,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 73.6,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 71.9,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 74.7,
+      "puntaje": 45,
+      "revisar": false
+    },
+    {
+      "tiempo": 74.8,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 75.6,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 75.4,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 76.0,
+      "puntaje": 75,
+      "revisar": false
+    },
+    {
+      "tiempo": 77.9,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 79.1,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 81.3,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 87.0,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 34.8,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 61.3,
+      "puntaje": 20,
+      "revisar": false
+    },
+    {
+      "tiempo": 56.0,
+      "puntaje": 80,
+      "revisar": false
+    },
+    {
+      "tiempo": 54.7,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 59.2,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 57.2,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 60.3,
+      "puntaje": 85,
+      "revisar": false
+    },
+    {
+      "tiempo": 59.8,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 60.0,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 59.3,
+      "puntaje": 100,
+      "revisar": false
+    },
+    {
+      "tiempo": 63.6,
+      "puntaje": 85,
+      "revisar": false
+    },
+    {
+      "tiempo": 63.4,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 63.8,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 67.2,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 69.5,
+      "puntaje": 25,
+      "revisar": false
+    },
+    {
+      "tiempo": 70.3,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 70.7,
+      "puntaje": 55,
+      "revisar": false
+    },
+    {
+      "tiempo": 69.0,
+      "puntaje": 60,
+      "revisar": false
+    },
+    {
+      "tiempo": 70.6,
+      "puntaje": 40,
+      "revisar": false
+    },
+    {
+      "tiempo": 70.5,
+      "puntaje": 80,
+      "revisar": false
+    },
+    {
+      "tiempo": 64.6,
+      "puntaje": 30,
+      "revisar": false
+    },
+    {
+      "tiempo": 75.1,
+      "puntaje": 50,
+      "revisar": false
+    },
+    {
+      "tiempo": 78.0,
+      "puntaje": 35,
+      "revisar": false
+    },
+    {
+      "tiempo": 79.4,
+      "puntaje": 70,
+      "revisar": false
+    },
+    {
+      "tiempo": 72.3,
+      "puntaje": 20,
+      "revisar": false
+    }
+  ],
+  "tiempo_minutos": {
+    "promedio": 35.3,
+    "mediana": 31.8
+  },
+  "integridad": {
+    "casos_a_revisar": 11,
+    "con_alertas": 176,
+    "sobresalientes": 137,
+    "cambios_pestana": 260,
+    "click_derecho": 354
+  }
+}

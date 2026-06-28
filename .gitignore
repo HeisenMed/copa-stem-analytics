@@ -1,0 +1,30 @@
+# ─── Python ───────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+*.egg-info/
+
+# ─── IDE / editores ───────────────────────────────────────
+.idea/
+.claude/
+.vscode/
+
+# ─── DATOS CON PII — NUNCA SUBIR ──────────────────────────
+# CSV crudos de Supabase (nombres, documentos, correos)
+data_raw/
+*.csv
+
+# Salida web con datos personales (detalle nominal / rankings con nombres)
+web_data/colegios_detalle/
+web_data/ranking_estudiantes.json
+
+# ─── Artefactos generados (se regeneran con el pipeline) ──
+analysis/figuras/
+
+# ─── Sistema operativo ────────────────────────────────────
+.DS_Store
+Thumbs.db

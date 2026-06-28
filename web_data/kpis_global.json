@@ -1,0 +1,45 @@
+{
+  "generado_en": "2026-06-07T23:30:17.417741+00:00",
+  "tarjetas": [
+    {
+      "id": "inscritos",
+      "label": "Estudiantes inscritos",
+      "valor": 1930
+    },
+    {
+      "id": "colegios",
+      "label": "Colegios participantes",
+      "valor": 13
+    },
+    {
+      "id": "municipios",
+      "label": "Municipios",
+      "valor": 3
+    },
+    {
+      "id": "presentaron",
+      "label": "Presentaron la prueba",
+      "valor": 1203
+    },
+    {
+      "id": "tasa_presentacion",
+      "label": "Tasa de presentación (%)",
+      "valor": 62.3
+    },
+    {
+      "id": "promedio",
+      "label": "Promedio general",
+      "valor": 44.4
+    },
+    {
+      "id": "aprobacion",
+      "label": "Aprobación ≥60 (%)",
+      "valor": 29.8
+    },
+    {
+      "id": "revisar",
+      "label": "Casos a revisar",
+      "valor": 11
+    }
+  ]
+}
